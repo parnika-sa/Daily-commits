@@ -1,17 +1,17 @@
 {
   "schema_version": 2,
-  "date_ist": "2026-11-28",
+  "date_ist": "2026-11-29",
   "target_commits_per_day": 100,
-  "commits_today": 3,
-  "remaining_today": 97,
+  "commits_today": 1,
+  "remaining_today": 99,
   "status": "on-track",
-  "streak_days": 106,
+  "streak_days": 0,
   "commit_count_source": "git-history",
   "pending_commit_included": 1,
-  "last_commit_utc": "2026-11-28 04:42:54 UTC",
-  "last_commit_ist": "2026-11-28 10:12:54 IST",
-  "last_data_update_utc": "2026-11-28 13:37:49 UTC",
-  "last_data_update_ist": "2026-11-28 19:07:49 IST",
+  "last_commit_utc": "2026-11-28 13:37:49 UTC",
+  "last_commit_ist": "2026-11-28 19:07:49 IST",
+  "last_data_update_utc": "2026-11-28 21:19:34 UTC",
+  "last_data_update_ist": "2026-11-29 02:49:34 IST",
   "sources": {
     "github": {
       "label": "GitHub Trending",
@@ -36,10 +36,10 @@
     "crypto": {
       "label": "Crypto",
       "item_count": 4,
-      "last_fetch_utc": "2026-11-26 14:26:53 UTC",
-      "last_fetch_ist": "2026-11-26 19:56:53 IST",
-      "content_hash": "5f605b4553660de5c563f9b0172b3fd548ace892b3b0bba5dc71adc198b87913",
-      "content_hash_short": "5f605b455366",
+      "last_fetch_utc": "2026-11-28 21:19:34 UTC",
+      "last_fetch_ist": "2026-11-29 02:49:34 IST",
+      "content_hash": "e32dc6c0982352fbc6021c4b8ba134e9b3b3187870842444352231d5527db736",
+      "content_hash_short": "e32dc6c09823",
       "change_flag": true,
       "change_summary": "4 assets moved"
     }
