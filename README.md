@@ -2,13 +2,13 @@
 
 > Evidence-first dashboard powered by GitHub Trending, Hacker News, and CoinGecko snapshots.
 
-**Last Meaningful Data Update (UTC):** `2026-11-28 21:19:34 UTC`
+**Last Meaningful Data Update (UTC):** `2026-11-29 02:23:05 UTC`
 **Commit Policy:** `Commit only when tracked content changes`
 
 ## 📌 Today at a Glance
 
 - Top GitHub repo: **makecindy/cindy**
-- BTC: **$59,275.0** ↓ (-0.91%)
+- BTC: **$59,263.0** ↓ (-1.41%)
 - HN top story: **Farewell**
 
 ## 🔐 Data Freshness and Integrity
@@ -17,7 +17,7 @@
 | :--- | ---: | :--- | :--- | :--- |
 | GitHub Trending | 11 | 2026-10-26 06:07:34 UTC | `fa79e74f3cd5` | +10 new repos, top changed: yes |
 | Hacker News | 5 | 2026-11-28 13:37:49 UTC | `47dc94b1280e` | +4 new stories, top changed: yes |
-| Crypto | 4 | 2026-11-28 21:19:34 UTC | `e32dc6c09823` | 4 assets moved, biggest mover: solana |
+| Crypto | 4 | 2026-11-29 02:23:05 UTC | `9055dcfb127c` | 4 assets moved, biggest mover: solana |
 
 ## 🧭 Change Summary
 
@@ -30,11 +30,11 @@
 | Metric | Value |
 | :--- | :--- |
 | Date (IST) | `2026-11-29` |
-| Commits Today | `1` / `100` |
-| Remaining Today | `99` |
-| Progress | `░░░░░░░░░░░░░░░░░░░░` 1% |
-| Streak | `0` day(s) |
-| Last Commit (IST) | `2026-11-28 19:07:49 IST` |
+| Commits Today | `2` / `100` |
+| Remaining Today | `98` |
+| Progress | `░░░░░░░░░░░░░░░░░░░░` 2% |
+| Streak | `107` day(s) |
+| Last Commit (IST) | `2026-11-29 02:49:34 IST` |
 | Count Source | `git-history` |
 | Status | 🔄 `on-track` |
 
@@ -48,16 +48,16 @@
 | 2026-11-26 | 3 | `░░░░░░░░░░░░░░░░░░░░` 3% |
 | 2026-11-27 | 3 | `░░░░░░░░░░░░░░░░░░░░` 3% |
 | 2026-11-28 | 3 | `░░░░░░░░░░░░░░░░░░░░` 3% |
-| 2026-11-29 | 1 | `░░░░░░░░░░░░░░░░░░░░` 1% |
+| 2026-11-29 | 2 | `░░░░░░░░░░░░░░░░░░░░` 2% |
 
 ## 💰 Crypto Snapshot
 
 | Asset | Price (USD) | 24h Change | Trend |
 | :--- | ---: | ---: | :---: |
-| Bitcoin | $59,275.0 | -0.91% | 🔴 |
-| Ethereum | $1,644.57 | -1.34% | 🔴 |
-| Solana | $70.25 | -2.31% | 🔴 |
-| Bnb | $550.24 | -0.57% | 🔴 |
+| Bitcoin | $59,263.0 | -1.41% | 🔴 |
+| Ethereum | $1,642.26 | -1.53% | 🔴 |
+| Solana | $70.4 | -2.16% | 🔴 |
+| Bnb | $550.8 | -0.88% | 🔴 |
 
 ## 🚀 Top Trending Repositories
 

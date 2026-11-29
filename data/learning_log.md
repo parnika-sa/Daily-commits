@@ -4,14 +4,15 @@ This log tracks what I explored each day through the intelligence engine.
 
 ---
 
-## 📅 2026-11-29 (last updated: 02:49 IST)
+
+## 📅 2026-11-29 (last updated: 07:53 IST)
 
 ### 🧪 Source Integrity Snapshot
 | Source | Items | Last Fetch (IST) | Hash | Change Signal |
 | :--- | ---: | :--- | :--- | :--- |
 | GitHub Trending | 11 | 2026-10-26 11:37:34 IST | fa79e74f3cd5 | +10 new repos, top changed: yes |
 | Hacker News | 5 | 2026-11-28 19:07:49 IST | 47dc94b1280e | +4 new stories, top changed: yes |
-| Crypto | 4 | 2026-11-29 02:49:34 IST | e32dc6c09823 | 4 assets moved, biggest mover: solana |
+| Crypto | 4 | 2026-11-29 07:53:05 IST | 9055dcfb127c | 4 assets moved, biggest mover: solana |
 
 ### 🔎 What Changed Since Previous Snapshot
 - GitHub: +10 new repos, top changed: yes
@@ -38,14 +39,12 @@ This log tracks what I explored each day through the intelligence engine.
 - [Loom seamlessly combines weaving, knitting and braiding](https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding) — Score: 182
 
 ### 💰 Crypto at Time of Update
-- Bitcoin: $59,275.0 🔴 -0.91%
-- Ethereum: $1,644.57 🔴 -1.34%
-- Solana: $70.25 🔴 -2.31%
-- Bnb: $550.24 🔴 -0.57%
+- Bitcoin: $59,263.0 🔴 -1.41%
+- Ethereum: $1,642.26 🔴 -1.53%
+- Solana: $70.4 🔴 -2.16%
+- Bnb: $550.8 🔴 -0.88%
 
 ---
-
-
 ## 📅 2026-11-28 (last updated: 19:07 IST)
 
 ### 🧪 Source Integrity Snapshot
