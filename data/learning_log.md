@@ -5,18 +5,19 @@ This log tracks what I explored each day through the intelligence engine.
 ---
 
 
-## 📅 2026-11-29 (last updated: 07:53 IST)
+
+## 📅 2026-11-29 (last updated: 16:14 IST)
 
 ### 🧪 Source Integrity Snapshot
 | Source | Items | Last Fetch (IST) | Hash | Change Signal |
 | :--- | ---: | :--- | :--- | :--- |
 | GitHub Trending | 11 | 2026-10-26 11:37:34 IST | fa79e74f3cd5 | +10 new repos, top changed: yes |
-| Hacker News | 5 | 2026-11-28 19:07:49 IST | 47dc94b1280e | +4 new stories, top changed: yes |
+| Hacker News | 5 | 2026-11-29 16:14:58 IST | 2ced90af35e4 | +5 new stories, top changed: yes |
 | Crypto | 4 | 2026-11-29 07:53:05 IST | 9055dcfb127c | 4 assets moved, biggest mover: solana |
 
 ### 🔎 What Changed Since Previous Snapshot
 - GitHub: +10 new repos, top changed: yes
-- Hacker News: +4 new stories, top changed: yes
+- Hacker News: +5 new stories, top changed: yes
 - Crypto: 4 assets moved, biggest mover: solana
 
 ### 🚀 Trending Repos Tracked Today
@@ -32,11 +33,11 @@ This log tracks what I explored each day through the intelligence engine.
   ⭐ 647 stars today
 
 ### 📰 Hacker News Stories
-- [Farewell](https://github.com/p-e-w/heretic/issues/601) — Score: 284
-- [Show HN: Luciole Mono – terminal font designed for legibility](https://scriptor-pro.github.io/luciole-mono/) — Score: 20
-- [Claude Code sabotage: preliminary benchmarking](https://xinyadu.github.io/blog/claude-code-sabotage.html) — Score: 56
-- [Unkernel: Real Linux kernel, compiled to WebAssembly](https://unkernel.dev) — Score: 435
-- [Loom seamlessly combines weaving, knitting and braiding](https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding) — Score: 182
+- [Attention Kmart shoppers – music played over the store PA](https://www.attentionshoppers.net/) — Score: 308
+- [FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have](https://arxiv.org/abs/2609.37693) — Score: 76
+- [The M-Vave FM-1 FM Synthesizer and the Success of Open Source](https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source) — Score: 50
+- [Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan](https://adamgreenough.net/blog/wordpress-php-versions/) — Score: 132
+- ['Enormous fear': Scientist shares arrest by ICE despite pristine paper trail](https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail) — Score: 48
 
 ### 💰 Crypto at Time of Update
 - Bitcoin: $59,263.0 🔴 -1.41%

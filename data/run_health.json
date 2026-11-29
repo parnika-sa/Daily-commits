@@ -2,16 +2,16 @@
   "schema_version": 2,
   "date_ist": "2026-11-29",
   "target_commits_per_day": 100,
-  "commits_today": 2,
-  "remaining_today": 98,
+  "commits_today": 3,
+  "remaining_today": 97,
   "status": "on-track",
   "streak_days": 107,
   "commit_count_source": "git-history",
   "pending_commit_included": 1,
-  "last_commit_utc": "2026-11-28 21:19:34 UTC",
-  "last_commit_ist": "2026-11-29 02:49:34 IST",
-  "last_data_update_utc": "2026-11-29 02:23:05 UTC",
-  "last_data_update_ist": "2026-11-29 07:53:05 IST",
+  "last_commit_utc": "2026-11-29 02:23:05 UTC",
+  "last_commit_ist": "2026-11-29 07:53:05 IST",
+  "last_data_update_utc": "2026-11-29 10:44:58 UTC",
+  "last_data_update_ist": "2026-11-29 16:14:58 IST",
   "sources": {
     "github": {
       "label": "GitHub Trending",
@@ -26,12 +26,12 @@
     "hacker_news": {
       "label": "Hacker News",
       "item_count": 5,
-      "last_fetch_utc": "2026-11-28 13:37:49 UTC",
-      "last_fetch_ist": "2026-11-28 19:07:49 IST",
-      "content_hash": "47dc94b1280ea2025f814365c89411c81c659f28d41d4a02b60b20bb6e6a5af8",
-      "content_hash_short": "47dc94b1280e",
+      "last_fetch_utc": "2026-11-29 10:44:58 UTC",
+      "last_fetch_ist": "2026-11-29 16:14:58 IST",
+      "content_hash": "2ced90af35e44833360fbc10c4bcd888bb1118c8d0df8dd7080890108860f9f2",
+      "content_hash_short": "2ced90af35e4",
       "change_flag": true,
-      "change_summary": "+4 new stories"
+      "change_summary": "+5 new stories"
     },
     "crypto": {
       "label": "Crypto",
