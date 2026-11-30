@@ -5,14 +5,15 @@ This log tracks what I explored each day through the intelligence engine.
 ---
 
 
-## 📅 2026-11-30 (last updated: 16:14 IST)
+
+## 📅 2026-11-30 (last updated: 14:57 IST)
 
 ### 🧪 Source Integrity Snapshot
 | Source | Items | Last Fetch (IST) | Hash | Change Signal |
 | :--- | ---: | :--- | :--- | :--- |
 | GitHub Trending | 11 | 2026-10-26 11:37:34 IST | fa79e74f3cd5 | +10 new repos, top changed: yes |
 | Hacker News | 5 | 2026-11-29 16:14:58 IST | 2ced90af35e4 | +5 new stories, top changed: yes |
-| Crypto | 4 | 2026-11-29 07:53:05 IST | 9055dcfb127c | 4 assets moved, biggest mover: solana |
+| Crypto | 4 | 2026-11-30 14:57:48 IST | ed83f35b6c6e | 4 assets moved, biggest mover: solana |
 
 ### 🔎 What Changed Since Previous Snapshot
 - GitHub: +10 new repos, top changed: yes
@@ -39,10 +40,10 @@ This log tracks what I explored each day through the intelligence engine.
 - ['Enormous fear': Scientist shares arrest by ICE despite pristine paper trail](https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail) — Score: 48
 
 ### 💰 Crypto at Time of Update
-- Bitcoin: $59,263.0 🔴 -1.41%
-- Ethereum: $1,642.26 🔴 -1.53%
-- Solana: $70.4 🔴 -2.16%
-- Bnb: $550.8 🔴 -0.88%
+- Bitcoin: $59,258.0 🟢 +0.91%
+- Ethereum: $1,651.91 🟢 +1.81%
+- Solana: $71.39 🟢 +2.31%
+- Bnb: $551.27 🟢 +1.06%
 
 ---
 ## 📅 2026-11-29 (last updated: 16:14 IST)
