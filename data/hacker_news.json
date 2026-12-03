@@ -2,49 +2,49 @@
   "meta": {
     "schema_version": 2,
     "source_url": "https://hacker-news.firebaseio.com/v0/topstories.json",
-    "fetched_at_utc": "2026-11-29 10:44:58 UTC",
-    "fetched_at_ist": "2026-11-29 16:14:58 IST",
+    "fetched_at_utc": "2026-12-03 11:37:28 UTC",
+    "fetched_at_ist": "2026-12-03 17:07:28 IST",
     "item_count": 5,
-    "content_hash": "2ced90af35e44833360fbc10c4bcd888bb1118c8d0df8dd7080890108860f9f2",
-    "previous_hash": "47dc94b1280ea2025f814365c89411c81c659f28d41d4a02b60b20bb6e6a5af8",
+    "content_hash": "01eb3fee37a393a93b1a31c530b50f89445bca88b9f5afd2f831529eb3d88cd7",
+    "previous_hash": "2ced90af35e44833360fbc10c4bcd888bb1118c8d0df8dd7080890108860f9f2",
     "new_story_ids_vs_previous": 5,
     "top_story_changed": true
   },
   "stories": [
     {
-      "id": 50684400,
-      "title": "Attention Kmart shoppers – music played over the store PA",
-      "url": "https://www.attentionshoppers.net/",
-      "score": 308,
-      "comments": 79
+      "id": 50742477,
+      "title": "Anatomy of an AI Kill Chain",
+      "url": "https://ai-killchain.airwars.org",
+      "score": 198,
+      "comments": 121
     },
     {
-      "id": 50685643,
-      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
-      "url": "https://arxiv.org/abs/2609.37693",
-      "score": 76,
-      "comments": 23
+      "id": 50730738,
+      "title": "NSA advises immediate transition to post-quantum cryptography",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "score": 2349,
+      "comments": 1150
     },
     {
-      "id": 50629853,
-      "title": "The M-Vave FM-1 FM Synthesizer and the Success of Open Source",
-      "url": "https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source",
-      "score": 50,
-      "comments": 28
-    },
-    {
-      "id": 50683972,
-      "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
-      "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
-      "score": 132,
-      "comments": 49
-    },
-    {
-      "id": 50686093,
-      "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
-      "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
-      "score": 48,
+      "id": 50742379,
+      "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
+      "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+      "score": 63,
       "comments": 15
+    },
+    {
+      "id": 50736464,
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "score": 844,
+      "comments": 187
+    },
+    {
+      "id": 50743564,
+      "title": "Free weekly UK online supermarket shelf-price index (CC BY 4.0 CSV)",
+      "url": "https://data.yappman.com/shelf-price-index/",
+      "score": 13,
+      "comments": 9
     }
   ]
 }
