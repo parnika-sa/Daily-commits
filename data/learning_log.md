@@ -4,6 +4,46 @@ This log tracks what I explored each day through the intelligence engine.
 
 ---
 
+## 📅 2026-12-05 (last updated: 12:53 IST)
+
+### 🧪 Source Integrity Snapshot
+| Source | Items | Last Fetch (IST) | Hash | Change Signal |
+| :--- | ---: | :--- | :--- | :--- |
+| GitHub Trending | 11 | 2026-10-26 11:37:34 IST | fa79e74f3cd5 | +10 new repos, top changed: yes |
+| Hacker News | 5 | 2026-12-03 17:07:28 IST | 01eb3fee37a3 | +5 new stories, top changed: yes |
+| Crypto | 4 | 2026-12-04 12:53:26 IST | 31ec45db50e7 | 4 assets moved, biggest mover: bitcoin |
+
+### 🔎 What Changed Since Previous Snapshot
+- GitHub: +10 new repos, top changed: yes
+- Hacker News: +5 new stories, top changed: yes
+- Crypto: 4 assets moved, biggest mover: bitcoin
+
+### 🚀 Trending Repos Tracked Today
+- **[makecindy/cindy](https://github.com/makecindy/cindy)** (TypeScript) — Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开  
+  ⭐ 675 stars today
+- **[Nutlope/hallmark](https://github.com/Nutlope/hallmark)** (CSS) — Anti-AI-slop design skill for Claude Code, Cursor, and Codex.  
+  ⭐ 1,317 stars today
+- **[debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)** (Python) — VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloni  
+  ⭐ 1,592 stars today
+- **[pbakaus/impeccable](https://github.com/pbakaus/impeccable)** (Rust) — The design language that makes your AI harness better at design.  
+  ⭐ 1,092 stars today
+- **[pollen-robotics/microduck](https://github.com/pollen-robotics/microduck)** (Rust) — A Tiny biped duck robot 🦆  
+  ⭐ 647 stars today
+
+### 📰 Hacker News Stories
+- [Anatomy of an AI Kill Chain](https://ai-killchain.airwars.org) — Score: 198
+- [NSA advises immediate transition to post-quantum cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) — Score: 2349
+- [Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios](https://github.com/welcome-to-the-sunny-side/misa77/tree/main) — Score: 63
+- [Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html) — Score: 844
+- [Free weekly UK online supermarket shelf-price index (CC BY 4.0 CSV)](https://data.yappman.com/shelf-price-index/) — Score: 13
+
+### 💰 Crypto at Time of Update
+- Bitcoin: $51,045.0 🔴 -9.19%
+- Ethereum: $1,551.51 🔴 -1.65%
+- Solana: $67.43 🟢 +1.47%
+- Bnb: $504.69 🔴 -6.11%
+
+---
 
 ## 📅 2026-12-04 (last updated: 12:53 IST)
 
