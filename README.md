@@ -2,13 +2,13 @@
 
 > Evidence-first dashboard powered by GitHub Trending, Hacker News, and CoinGecko snapshots.
 
-**Last Meaningful Data Update (UTC):** `2026-12-05 13:34:52 UTC`
+**Last Meaningful Data Update (UTC):** `2026-12-05 21:29:47 UTC`
 **Commit Policy:** `Commit only when tracked content changes`
 
 ## 📌 Today at a Glance
 
 - Top GitHub repo: **makecindy/cindy**
-- BTC: **$44,378.0** ↓ (-14.23%)
+- BTC: **$43,594.0** ↓ (-9.29%)
 - HN top story: **Attention Costs $100k**
 
 ## 🔐 Data Freshness and Integrity
@@ -17,24 +17,24 @@
 | :--- | ---: | :--- | :--- | :--- |
 | GitHub Trending | 11 | 2026-10-26 06:07:34 UTC | `fa79e74f3cd5` | +10 new repos, top changed: yes |
 | Hacker News | 5 | 2026-12-05 13:34:52 UTC | `782d0c542c7d` | +5 new stories, top changed: yes |
-| Crypto | 4 | 2026-12-05 04:21:51 UTC | `b207a194c17e` | 4 assets moved, biggest mover: solana |
+| Crypto | 4 | 2026-12-05 21:29:47 UTC | `7de6ddb8e603` | 4 assets moved, biggest mover: ethereum |
 
 ## 🧭 Change Summary
 
 - GitHub: +10 new repos, top changed: yes
 - Hacker News: +5 new stories, top changed: yes
-- Crypto: 4 assets moved, biggest mover: solana
+- Crypto: 4 assets moved, biggest mover: ethereum
 
 ## 🩺 Engine Health
 
 | Metric | Value |
 | :--- | :--- |
-| Date (IST) | `2026-12-05` |
-| Commits Today | `3` / `100` |
-| Remaining Today | `97` |
-| Progress | `░░░░░░░░░░░░░░░░░░░░` 3% |
-| Streak | `113` day(s) |
-| Last Commit (IST) | `2026-12-05 09:51:52 IST` |
+| Date (IST) | `2026-12-06` |
+| Commits Today | `1` / `100` |
+| Remaining Today | `99` |
+| Progress | `░░░░░░░░░░░░░░░░░░░░` 1% |
+| Streak | `0` day(s) |
+| Last Commit (IST) | `2026-12-05 19:04:53 IST` |
 | Count Source | `git-history` |
 | Status | 🔄 `on-track` |
 
@@ -42,22 +42,22 @@
 
 | Date | Commits | Progress |
 | :--- | :--- | :--- |
-| 2026-11-29 | 3 | `░░░░░░░░░░░░░░░░░░░░` 3% |
 | 2026-11-30 | 3 | `░░░░░░░░░░░░░░░░░░░░` 3% |
 | 2026-12-01 | 2 | `░░░░░░░░░░░░░░░░░░░░` 2% |
 | 2026-12-02 | 1 | `░░░░░░░░░░░░░░░░░░░░` 1% |
 | 2026-12-03 | 1 | `░░░░░░░░░░░░░░░░░░░░` 1% |
 | 2026-12-04 | 2 | `░░░░░░░░░░░░░░░░░░░░` 2% |
 | 2026-12-05 | 3 | `░░░░░░░░░░░░░░░░░░░░` 3% |
+| 2026-12-06 | 1 | `░░░░░░░░░░░░░░░░░░░░` 1% |
 
 ## 💰 Crypto Snapshot
 
 | Asset | Price (USD) | 24h Change | Trend |
 | :--- | ---: | ---: | :---: |
-| Bitcoin | $44,378.0 | -14.23% | 🔴 |
-| Ethereum | $1,397.19 | -11.65% | 🔴 |
-| Solana | $56.81 | -16.04% | 🔴 |
-| Bnb | $430.06 | -15.38% | 🔴 |
+| Bitcoin | $43,594.0 | -9.29% | 🔴 |
+| Ethereum | $1,337.75 | -11.42% | 🔴 |
+| Solana | $57.02 | -6.91% | 🔴 |
+| Bnb | $428.63 | -9.46% | 🔴 |
 
 ## 🚀 Top Trending Repositories
 
