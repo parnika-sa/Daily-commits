@@ -5,13 +5,14 @@ This log tracks what I explored each day through the intelligence engine.
 ---
 
 
-## 📅 2026-12-05 (last updated: 09:51 IST)
+
+## 📅 2026-12-05 (last updated: 19:04 IST)
 
 ### 🧪 Source Integrity Snapshot
 | Source | Items | Last Fetch (IST) | Hash | Change Signal |
 | :--- | ---: | :--- | :--- | :--- |
 | GitHub Trending | 11 | 2026-10-26 11:37:34 IST | fa79e74f3cd5 | +10 new repos, top changed: yes |
-| Hacker News | 5 | 2026-12-03 17:07:28 IST | 01eb3fee37a3 | +5 new stories, top changed: yes |
+| Hacker News | 5 | 2026-12-05 19:04:52 IST | 782d0c542c7d | +5 new stories, top changed: yes |
 | Crypto | 4 | 2026-12-05 09:51:51 IST | b207a194c17e | 4 assets moved, biggest mover: solana |
 
 ### 🔎 What Changed Since Previous Snapshot
@@ -32,11 +33,11 @@ This log tracks what I explored each day through the intelligence engine.
   ⭐ 647 stars today
 
 ### 📰 Hacker News Stories
-- [Anatomy of an AI Kill Chain](https://ai-killchain.airwars.org) — Score: 198
-- [NSA advises immediate transition to post-quantum cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) — Score: 2349
-- [Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios](https://github.com/welcome-to-the-sunny-side/misa77/tree/main) — Score: 63
-- [Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html) — Score: 844
-- [Free weekly UK online supermarket shelf-price index (CC BY 4.0 CSV)](https://data.yappman.com/shelf-price-index/) — Score: 13
+- [Attention Costs $100k](https://tornikeo.com/your-attention-costs-100k/) — Score: 337
+- [Google Play Integrity locks out alternative operating systems](https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems) — Score: 393
+- [Why not rewrite ESLint in Rust?](https://github.com/eslint/eslint/discussions/21626) — Score: 13
+- [California to require businesses to provide customers with human support](https://calmatters.digitaldemocracy.org/bills/b-29278) — Score: 188
+- [My OpenAI Dot made a discovery without me asking](https://echo.ls/dots-cwc/) — Score: 674
 
 ### 💰 Crypto at Time of Update
 - Bitcoin: $44,378.0 🔴 -14.23%
