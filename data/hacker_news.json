@@ -2,49 +2,49 @@
   "meta": {
     "schema_version": 2,
     "source_url": "https://hacker-news.firebaseio.com/v0/topstories.json",
-    "fetched_at_utc": "2026-12-05 13:34:52 UTC",
-    "fetched_at_ist": "2026-12-05 19:04:52 IST",
+    "fetched_at_utc": "2026-12-06 02:36:10 UTC",
+    "fetched_at_ist": "2026-12-06 08:06:10 IST",
     "item_count": 5,
-    "content_hash": "782d0c542c7d972e1d26604fb71697eecf6638ca6e3b1787e7fd28139b36b4aa",
-    "previous_hash": "01eb3fee37a393a93b1a31c530b50f89445bca88b9f5afd2f831529eb3d88cd7",
+    "content_hash": "bb2a925ad2a4eea0d95b5c59f14e94c00d5ef7756af10caba3ebeccea46577cb",
+    "previous_hash": "782d0c542c7d972e1d26604fb71697eecf6638ca6e3b1787e7fd28139b36b4aa",
     "new_story_ids_vs_previous": 5,
     "top_story_changed": true
   },
   "stories": [
     {
-      "id": 50772169,
-      "title": "Attention Costs $100k",
-      "url": "https://tornikeo.com/your-attention-costs-100k/",
-      "score": 337,
-      "comments": 150
+      "id": 50761662,
+      "title": "Owls in Towels",
+      "url": "https://owlsintowels.org/",
+      "score": 90,
+      "comments": 8
     },
     {
-      "id": 50770970,
-      "title": "Google Play Integrity locks out alternative operating systems",
-      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
-      "score": 393,
-      "comments": 157
+      "id": 50775641,
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "score": 929,
+      "comments": 674
     },
     {
-      "id": 50773224,
-      "title": "Why not rewrite ESLint in Rust?",
-      "url": "https://github.com/eslint/eslint/discussions/21626",
-      "score": 13,
-      "comments": 1
+      "id": 50779419,
+      "title": "The bitter lesson for agent memory",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "score": 123,
+      "comments": 36
     },
     {
-      "id": 50771319,
-      "title": "California to require businesses to provide customers with human support",
-      "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
-      "score": 188,
-      "comments": 103
+      "id": 50779630,
+      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+      "url": "https://github.com/ActionRetro/nugget-linux",
+      "score": 51,
+      "comments": 10
     },
     {
-      "id": 50768834,
-      "title": "My OpenAI Dot made a discovery without me asking",
-      "url": "https://echo.ls/dots-cwc/",
-      "score": 674,
-      "comments": 332
+      "id": 50778049,
+      "title": "OpenBridge, a modern standard for industrial UIs",
+      "url": "https://www.openbridge.no",
+      "score": 205,
+      "comments": 36
     }
   ]
 }
