@@ -2,49 +2,49 @@
   "meta": {
     "schema_version": 2,
     "source_url": "https://hacker-news.firebaseio.com/v0/topstories.json",
-    "fetched_at_utc": "2026-12-07 09:34:53 UTC",
-    "fetched_at_ist": "2026-12-07 15:04:53 IST",
+    "fetched_at_utc": "2026-12-08 20:40:01 UTC",
+    "fetched_at_ist": "2026-12-09 02:10:01 IST",
     "item_count": 5,
-    "content_hash": "be84a97643c0bb442eaa0c65b084035aba38c6e27a31dbe47e44329bd8086998",
-    "previous_hash": "bb2a925ad2a4eea0d95b5c59f14e94c00d5ef7756af10caba3ebeccea46577cb",
+    "content_hash": "065e4d5b8c7611470646fc29cd239c820b26ce08493d6d553c5088b3dc57d44a",
+    "previous_hash": "be84a97643c0bb442eaa0c65b084035aba38c6e27a31dbe47e44329bd8086998",
     "new_story_ids_vs_previous": 5,
     "top_story_changed": true
   },
   "stories": [
     {
-      "id": 50753954,
-      "title": "Hardware design rules you should never break",
-      "url": "https://predictabledesigns.com/hardware-design-rules-never-break/",
-      "score": 216,
-      "comments": 51
+      "id": 50810966,
+      "title": "Nano Banana 3",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "score": 577,
+      "comments": 292
     },
     {
-      "id": 50784883,
-      "title": "Making open-source models reliable research assistants for mathematicians",
-      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-      "score": 907,
-      "comments": 318
+      "id": 50809071,
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "score": 464,
+      "comments": 348
     },
     {
-      "id": 50790663,
-      "title": "FreeCAD 26.3 released, moving to three releases a year",
-      "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
-      "score": 111,
-      "comments": 53
+      "id": 50807594,
+      "title": "Security Update Regarding HashiCorp CI Systems",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+      "score": 719,
+      "comments": 311
     },
     {
-      "id": 50790089,
-      "title": "Anonymous Lean proof of resolution of singularities",
-      "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
-      "score": 395,
-      "comments": 251
+      "id": 50810899,
+      "title": "State of AI 2026 by OpenRouter",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "score": 167,
+      "comments": 57
     },
     {
-      "id": 50790598,
-      "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
-      "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
-      "score": 141,
-      "comments": 102
+      "id": 50813095,
+      "title": "Vega",
+      "url": "https://www.nianticspatial.com/blog/vega",
+      "score": 66,
+      "comments": 11
     }
   ]
 }
