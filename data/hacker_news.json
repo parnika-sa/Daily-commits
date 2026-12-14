@@ -2,49 +2,49 @@
   "meta": {
     "schema_version": 2,
     "source_url": "https://hacker-news.firebaseio.com/v0/topstories.json",
-    "fetched_at_utc": "2026-12-13 13:40:56 UTC",
-    "fetched_at_ist": "2026-12-13 19:10:56 IST",
+    "fetched_at_utc": "2026-12-14 04:35:24 UTC",
+    "fetched_at_ist": "2026-12-14 10:05:24 IST",
     "item_count": 5,
-    "content_hash": "248c5b67b87de7d583459341a8a722268c19008ed9698a794dd8830c80fa5c66",
-    "previous_hash": "065e4d5b8c7611470646fc29cd239c820b26ce08493d6d553c5088b3dc57d44a",
+    "content_hash": "39854e11f4f2498223581b2fe9afd760506882345a362b51f778e742c7d9bac4",
+    "previous_hash": "248c5b67b87de7d583459341a8a722268c19008ed9698a794dd8830c80fa5c66",
     "new_story_ids_vs_previous": 5,
     "top_story_changed": true
   },
   "stories": [
     {
-      "id": 50874752,
-      "title": "Disappearing White Christmas",
-      "url": "https://www.adriankrebs.ch/blog/white-christmas/",
-      "score": 85,
-      "comments": 42
+      "id": 50883914,
+      "title": "Young viewers are losing interest in AI-made content",
+      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+      "score": 203,
+      "comments": 200
     },
     {
-      "id": 50872798,
-      "title": "Ask HN: What are you optimistic about?",
-      "url": "https://news.ycombinator.com/item?id=50872798",
-      "score": 281,
-      "comments": 573
+      "id": 50883369,
+      "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+      "score": 174,
+      "comments": 50
     },
     {
-      "id": 50875995,
-      "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B",
-      "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
-      "score": 59,
-      "comments": 6
+      "id": 50882876,
+      "title": "I’m leaving Canonical and planning to support open source software in Namibia",
+      "url": "https://vurt.org/articles/leaving-canonical/",
+      "score": 219,
+      "comments": 43
     },
     {
-      "id": 50875205,
-      "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
-      "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
-      "score": 39,
-      "comments": 23
+      "id": 50880229,
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "url": "https://gravitylinux.org/blog/m4-release/",
+      "score": 421,
+      "comments": 191
     },
     {
-      "id": 50873078,
-      "title": "Memory safe C and C++, checked at compile time",
-      "url": "https://safe-c-project.github.io/",
-      "score": 226,
-      "comments": 122
+      "id": 50880426,
+      "title": "Ask HN: What are you working on? (December 2026)",
+      "url": "https://news.ycombinator.com/item?id=50880426",
+      "score": 201,
+      "comments": 661
     }
   ]
 }
