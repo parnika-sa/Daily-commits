@@ -2,49 +2,49 @@
   "meta": {
     "schema_version": 2,
     "source_url": "https://hacker-news.firebaseio.com/v0/topstories.json",
-    "fetched_at_utc": "2026-12-14 21:36:12 UTC",
-    "fetched_at_ist": "2026-12-15 03:06:12 IST",
+    "fetched_at_utc": "2026-12-15 15:42:15 UTC",
+    "fetched_at_ist": "2026-12-15 21:12:15 IST",
     "item_count": 5,
-    "content_hash": "467114d6647984e8ddd767aa2f388041f682d55010ac1f3c59e7077ddb63539f",
-    "previous_hash": "39854e11f4f2498223581b2fe9afd760506882345a362b51f778e742c7d9bac4",
+    "content_hash": "a6d302159d771442679ba3460090b151394a02b7f86420272d208c899b5d426d",
+    "previous_hash": "467114d6647984e8ddd767aa2f388041f682d55010ac1f3c59e7077ddb63539f",
     "new_story_ids_vs_previous": 5,
     "top_story_changed": true
   },
   "stories": [
     {
-      "id": 50895017,
-      "title": "Skydive",
-      "url": "https://openai.com/index/meet-skydive/",
-      "score": 622,
-      "comments": 601
+      "id": 50903585,
+      "title": "Principles of Loop Engineering",
+      "url": "https://jonathannen.com/principles-of-loop-engineering/",
+      "score": 276,
+      "comments": 164
     },
     {
-      "id": 50889013,
-      "title": "DeepSeek-v4.1-Flash-1214",
-      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
-      "score": 1656,
-      "comments": 717
+      "id": 50905789,
+      "title": "There's a difference between a programmer and vibecoder",
+      "url": "https://blog.404oops.com/theres-a-difference-between-a-programmer-and-vibecoder/",
+      "score": 48,
+      "comments": 42
     },
     {
-      "id": 50893169,
-      "title": "Gemini Agent",
-      "url": "https://gemini.google/overview/agent/",
-      "score": 282,
-      "comments": 145
+      "id": 50887502,
+      "title": "Polish Diacritics: How To?",
+      "url": "https://www.twardoch.com/download/polishhowto/index.html",
+      "score": 71,
+      "comments": 36
     },
     {
-      "id": 50894248,
-      "title": "No home",
-      "url": "https://ethanmarcotte.com/wrote/no-home/",
-      "score": 186,
-      "comments": 67
+      "id": 50870037,
+      "title": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
+      "url": "https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4",
+      "score": 84,
+      "comments": 24
     },
     {
-      "id": 50896804,
-      "title": "MacBook can feel what you type: read keystrokes from the built-in motion sensor",
-      "url": "https://github.com/ds-kimi/keytremor",
-      "score": 33,
-      "comments": 8
+      "id": 50899404,
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "score": 783,
+      "comments": 367
     }
   ]
 }
