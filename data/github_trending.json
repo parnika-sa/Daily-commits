@@ -2,80 +2,86 @@
   "meta": {
     "schema_version": 2,
     "source_url": "https://github.com/trending",
-    "fetched_at_utc": "2026-10-26 06:07:34 UTC",
-    "fetched_at_ist": "2026-10-26 11:37:34 IST",
-    "item_count": 11,
-    "content_hash": "fa79e74f3cd57f2cf3849e3fb3c9c7e394045024b2d953b9e54824f753ad1d0c",
-    "previous_hash": "07c8297ead218d603759771ee0b9d9a6d454b94cd13c693ab772d0ffafc60e2b",
-    "new_repos_vs_previous": 10,
+    "fetched_at_utc": "2026-12-16 18:12:33 UTC",
+    "fetched_at_ist": "2026-12-16 23:42:33 IST",
+    "item_count": 12,
+    "content_hash": "c34ae000663455895897d164bd0c59a81d4caf60b68ef934a85f3e5f6aabd236",
+    "previous_hash": "fa79e74f3cd57f2cf3849e3fb3c9c7e394045024b2d953b9e54824f753ad1d0c",
+    "new_repos_vs_previous": 12,
     "top_repo_changed": true
   },
   "repos": [
     {
-      "name": "makecindy/cindy",
-      "description": "Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。",
-      "language": "TypeScript",
-      "stars_today": "675 stars today"
-    },
-    {
-      "name": "Nutlope/hallmark",
-      "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
-      "language": "CSS",
-      "stars_today": "1,317 stars today"
-    },
-    {
-      "name": "debpalash/VoiceStudio",
-      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-      "language": "Python",
-      "stars_today": "1,592 stars today"
-    },
-    {
-      "name": "pbakaus/impeccable",
-      "description": "The design language that makes your AI harness better at design.",
-      "language": "Rust",
-      "stars_today": "1,092 stars today"
-    },
-    {
-      "name": "pollen-robotics/microduck",
-      "description": "A Tiny biped duck robot 🦆",
-      "language": "Rust",
-      "stars_today": "647 stars today"
-    },
-    {
-      "name": "TauricResearch/TradingAgents",
-      "description": "TradingAgents: Multi-Agents LLM Financial Trading Framework",
-      "language": "Python",
-      "stars_today": "381 stars today"
-    },
-    {
-      "name": "Renhuai123/ziwei-doushu",
-      "description": "紫微斗数开源排盘引擎 — 基于倪海厦《天纪》体系，含完整排盘算法、四化系统、格局知识库、古籍原文数据",
-      "language": "TypeScript",
-      "stars_today": "199 stars today"
-    },
-    {
-      "name": "JetBrains/thinkrail",
-      "description": "Vibe code with pi in a lightweight, real IDE that customises itself around the way you work — The Vibe You Need",
-      "language": "TypeScript",
-      "stars_today": "51 stars today"
-    },
-    {
-      "name": "coollabsio/coolify",
-      "description": "An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.",
-      "language": "PHP",
-      "stars_today": "152 stars today"
-    },
-    {
-      "name": "cloudflare/security-audit-skill",
-      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "name": "openai/plugins",
+      "description": "OpenAI Plugins",
       "language": "JavaScript",
-      "stars_today": "2,878 stars today"
+      "stars_today": "621 stars today"
     },
     {
-      "name": "AgriciDaniel/claude-seo",
-      "description": "Universal SEO skill for Claude Code. 26 sub-skills + 19 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/Excel reporting. 9 optional extensions for live SEO data.",
+      "name": "danieldaeschle/rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "language": "Rust",
+      "stars_today": "830 stars today"
+    },
+    {
+      "name": "heygen-com/hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "language": "TypeScript",
+      "stars_today": "2,126 stars today"
+    },
+    {
+      "name": "shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "stars_today": "899 stars today"
+    },
+    {
+      "name": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars_today": "1,313 stars today"
+    },
+    {
+      "name": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
-      "stars_today": "197 stars today"
+      "stars_today": "2,615 stars today"
+    },
+    {
+      "name": "Zaneris/passenger",
+      "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+      "language": "C#",
+      "stars_today": "521 stars today"
+    },
+    {
+      "name": "horizon-rust/horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "language": "Rust",
+      "stars_today": "1,040 stars today"
+    },
+    {
+      "name": "jamwithai/production-agentic-rag-course",
+      "description": "No description",
+      "language": "Python",
+      "stars_today": "170 stars today"
+    },
+    {
+      "name": "vllm-project/vllm-ascend",
+      "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "language": "Python",
+      "stars_today": "6 stars today"
+    },
+    {
+      "name": "aquasecurity/trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "language": "Go",
+      "stars_today": "77 stars today"
+    },
+    {
+      "name": "gofiber/fiber",
+      "description": "⚡️ Express inspired web framework written in Go",
+      "language": "Go",
+      "stars_today": "124 stars today"
     }
   ]
 }

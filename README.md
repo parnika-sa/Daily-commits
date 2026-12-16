@@ -2,39 +2,39 @@
 
 > Evidence-first dashboard powered by GitHub Trending, Hacker News, and CoinGecko snapshots.
 
-**Last Meaningful Data Update (UTC):** `2026-12-16 07:28:30 UTC`
+**Last Meaningful Data Update (UTC):** `2026-12-16 18:12:34 UTC`
 **Commit Policy:** `Commit only when tracked content changes`
 
 ## 📌 Today at a Glance
 
-- Top GitHub repo: **makecindy/cindy**
-- BTC: **$44,209.0** ↑ (+0.25%)
-- HN top story: **Principles of Loop Engineering**
+- Top GitHub repo: **openai/plugins**
+- BTC: **$42,614.0** ↓ (-6.42%)
+- HN top story: **Gemini Titanium**
 
 ## 🔐 Data Freshness and Integrity
 
 | Source | Items | Last Fetch (UTC) | Hash | Change Summary |
 | :--- | ---: | :--- | :--- | :--- |
-| GitHub Trending | 11 | 2026-10-26 06:07:34 UTC | `fa79e74f3cd5` | +10 new repos, top changed: yes |
-| Hacker News | 5 | 2026-12-15 15:42:15 UTC | `a6d302159d77` | +5 new stories, top changed: yes |
-| Crypto | 4 | 2026-12-16 07:28:30 UTC | `dbd5ce02a1a7` | 4 assets moved, biggest mover: bnb |
+| GitHub Trending | 12 | 2026-12-16 18:12:33 UTC | `c34ae0006634` | +12 new repos, top changed: yes |
+| Hacker News | 5 | 2026-12-16 18:12:34 UTC | `375955c0f68a` | +5 new stories, top changed: yes |
+| Crypto | 4 | 2026-12-16 18:12:33 UTC | `cf14da9542a5` | 4 assets moved, biggest mover: ethereum |
 
 ## 🧭 Change Summary
 
-- GitHub: +10 new repos, top changed: yes
+- GitHub: +12 new repos, top changed: yes
 - Hacker News: +5 new stories, top changed: yes
-- Crypto: 4 assets moved, biggest mover: bnb
+- Crypto: 4 assets moved, biggest mover: ethereum
 
 ## 🩺 Engine Health
 
 | Metric | Value |
 | :--- | :--- |
 | Date (IST) | `2026-12-16` |
-| Commits Today | `1` / `100` |
-| Remaining Today | `99` |
-| Progress | `░░░░░░░░░░░░░░░░░░░░` 1% |
-| Streak | `0` day(s) |
-| Last Commit (IST) | `2026-12-15 21:12:15 IST` |
+| Commits Today | `2` / `100` |
+| Remaining Today | `98` |
+| Progress | `░░░░░░░░░░░░░░░░░░░░` 2% |
+| Streak | `124` day(s) |
+| Last Commit (IST) | `2026-12-16 12:58:31 IST` |
 | Count Source | `git-history` |
 | Status | 🔄 `on-track` |
 
@@ -48,39 +48,39 @@
 | 2026-12-13 | 2 | `░░░░░░░░░░░░░░░░░░░░` 2% |
 | 2026-12-14 | 1 | `░░░░░░░░░░░░░░░░░░░░` 1% |
 | 2026-12-15 | 2 | `░░░░░░░░░░░░░░░░░░░░` 2% |
-| 2026-12-16 | 1 | `░░░░░░░░░░░░░░░░░░░░` 1% |
+| 2026-12-16 | 2 | `░░░░░░░░░░░░░░░░░░░░` 2% |
 
 ## 💰 Crypto Snapshot
 
 | Asset | Price (USD) | 24h Change | Trend |
 | :--- | ---: | ---: | :---: |
-| Bitcoin | $44,209.0 | +0.25% | 🟢 |
-| Ethereum | $1,391.69 | +1.92% | 🟢 |
-| Solana | $55.24 | +0.18% | 🟢 |
-| Bnb | $430.72 | +2.22% | 🟢 |
+| Bitcoin | $42,614.0 | -6.42% | 🔴 |
+| Ethereum | $1,314.64 | -6.97% | 🔴 |
+| Solana | $53.11 | -5.66% | 🔴 |
+| Bnb | $417.76 | -4.44% | 🔴 |
 
 ## 🚀 Top Trending Repositories
 
 | Repository | Language | ⭐ Today | About |
 | :--- | :--- | ---: | :--- |
-| [makecindy/cindy](https://github.com/makecindy/cindy) | TypeScript | 675 stars today | Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开… |
-| [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | CSS | 1,317 stars today | Anti-AI-slop design skill for Claude Code, Cursor, and Codex. |
-| [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | Python | 1,592 stars today | VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloni… |
-| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Rust | 1,092 stars today | The design language that makes your AI harness better at design. |
-| [pollen-robotics/microduck](https://github.com/pollen-robotics/microduck) | Rust | 647 stars today | A Tiny biped duck robot 🦆 |
-| [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | Python | 381 stars today | TradingAgents: Multi-Agents LLM Financial Trading Framework |
-| [Renhuai123/ziwei-doushu](https://github.com/Renhuai123/ziwei-doushu) | TypeScript | 199 stars today | 紫微斗数开源排盘引擎 — 基于倪海厦《天纪》体系，含完整排盘算法、四化系统、格局知识库、古籍原文数据 |
-| [JetBrains/thinkrail](https://github.com/JetBrains/thinkrail) | TypeScript | 51 stars today | Vibe code with pi in a lightweight, real IDE that customises itself around the w… |
+| [openai/plugins](https://github.com/openai/plugins) | JavaScript | 621 stars today | OpenAI Plugins |
+| [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | Rust | 830 stars today | A fast, native Microsoft Teams chat client. |
+| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | TypeScript | 2,126 stars today | Open-source AI video editor: edit your own footage, or create and remake any vid… |
+| [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | HTML | 899 stars today | from vibe coding to agentic engineering - practice makes claude perfect |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | 1,313 stars today | Skills for Real Engineers. Straight from my .agents directory. |
+| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Python | 2,615 stars today | Autonomous Hacking Agent for Red Team |
+| [Zaneris/passenger](https://github.com/Zaneris/passenger) | C# | 521 stars today | An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and … |
+| [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | Rust | 1,040 stars today | Minecraft 26.3 rewritten in Rust. |
 
 ## 📰 Top Hacker News Stories
 
 | Story | Score | 💬 |
 | :--- | ---: | ---: |
-| [Principles of Loop Engineering](https://jonathannen.com/principles-of-loop-engineering/) | 276 | 164 |
-| [There's a difference between a programmer and vibecoder](https://blog.404oops.com/theres-a-difference-between-a-programmer-and-vibecoder/) | 48 | 42 |
-| [Polish Diacritics: How To?](https://www.twardoch.com/download/polishhowto/index.html) | 71 | 36 |
-| [Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island](https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4) | 84 | 24 |
-| [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) | 783 | 367 |
+| [Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/) | 338 | 164 |
+| [Micron and Apple expand partnership with American-made memory](https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/) | 232 | 87 |
+| [Allstate has been attacked almost continuously by AI tools](https://www.allstate.com/serviceupdate) | 174 | 111 |
+| [Opensky – Open-source alternative to OpenAI Skydive](https://github.com/saadkamal/opensky) | 192 | 60 |
+| [AI Undermines Decades of Research on Effective Problem Solving](https://www.fast.ai/posts/2026-12-09-problem-finding/) | 55 | 17 |
 
 ---
 > This README is generated by automation scripts in `scripts/`.
