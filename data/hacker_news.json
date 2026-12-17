@@ -2,49 +2,49 @@
   "meta": {
     "schema_version": 2,
     "source_url": "https://hacker-news.firebaseio.com/v0/topstories.json",
-    "fetched_at_utc": "2026-12-16 18:12:34 UTC",
-    "fetched_at_ist": "2026-12-16 23:42:34 IST",
+    "fetched_at_utc": "2026-12-17 00:02:45 UTC",
+    "fetched_at_ist": "2026-12-17 05:32:45 IST",
     "item_count": 5,
-    "content_hash": "375955c0f68a6c362ea7df78bcb398cd9efffd41467587781fea3a4047dc3280",
-    "previous_hash": "a6d302159d771442679ba3460090b151394a02b7f86420272d208c899b5d426d",
+    "content_hash": "cfe56ba937cd25c2f8c0e510c23f3d756fb1b247161c347e46695028a96567bd",
+    "previous_hash": "375955c0f68a6c362ea7df78bcb398cd9efffd41467587781fea3a4047dc3280",
     "new_story_ids_vs_previous": 5,
     "top_story_changed": true
   },
   "stories": [
     {
-      "id": 50921547,
-      "title": "Gemini Titanium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "score": 338,
-      "comments": 164
+      "id": 50924202,
+      "title": "The end of Anna's Archive",
+      "url": "https://annas-archive.gl/",
+      "score": 2056,
+      "comments": 469
     },
     {
-      "id": 50920167,
-      "title": "Micron and Apple expand partnership with American-made memory",
-      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-      "score": 232,
-      "comments": 87
+      "id": 50925154,
+      "title": "Own Your Phone Initiative",
+      "url": "https://www.ownyourphone.org/",
+      "score": 567,
+      "comments": 185
     },
     {
-      "id": 50921788,
-      "title": "Allstate has been attacked almost continuously by AI tools",
-      "url": "https://www.allstate.com/serviceupdate",
-      "score": 174,
-      "comments": 111
+      "id": 50927814,
+      "title": "I don't want your goddamn Claude output",
+      "url": "https://news.ycombinator.com/item?id=50927814",
+      "score": 157,
+      "comments": 37
     },
     {
-      "id": 50920909,
-      "title": "Opensky – Open-source alternative to OpenAI Skydive",
-      "url": "https://github.com/saadkamal/opensky",
-      "score": 192,
-      "comments": 60
+      "id": 50925298,
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "score": 205,
+      "comments": 83
     },
     {
-      "id": 50921804,
-      "title": "AI Undermines Decades of Research on Effective Problem Solving",
-      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-      "score": 55,
-      "comments": 17
+      "id": 50924548,
+      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+      "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+      "score": 292,
+      "comments": 81
     }
   ]
 }

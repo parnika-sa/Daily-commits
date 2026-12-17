@@ -2,38 +2,38 @@
   "meta": {
     "schema_version": 2,
     "source_url": "https://github.com/trending",
-    "fetched_at_utc": "2026-12-16 18:12:33 UTC",
-    "fetched_at_ist": "2026-12-16 23:42:33 IST",
+    "fetched_at_utc": "2026-12-17 00:02:44 UTC",
+    "fetched_at_ist": "2026-12-17 05:32:44 IST",
     "item_count": 12,
-    "content_hash": "c34ae000663455895897d164bd0c59a81d4caf60b68ef934a85f3e5f6aabd236",
-    "previous_hash": "fa79e74f3cd57f2cf3849e3fb3c9c7e394045024b2d953b9e54824f753ad1d0c",
-    "new_repos_vs_previous": 12,
-    "top_repo_changed": true
+    "content_hash": "9c91a4e74de8803831579bf06a2d6acc964c098016fc9cea5f3d129e768f328f",
+    "previous_hash": "c34ae000663455895897d164bd0c59a81d4caf60b68ef934a85f3e5f6aabd236",
+    "new_repos_vs_previous": 0,
+    "top_repo_changed": false
   },
   "repos": [
     {
       "name": "openai/plugins",
       "description": "OpenAI Plugins",
       "language": "JavaScript",
-      "stars_today": "621 stars today"
+      "stars_today": "620 stars today"
     },
     {
       "name": "danieldaeschle/rusty-teams",
       "description": "A fast, native Microsoft Teams chat client.",
       "language": "Rust",
-      "stars_today": "830 stars today"
+      "stars_today": "825 stars today"
     },
     {
       "name": "heygen-com/hyperframes",
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "language": "TypeScript",
-      "stars_today": "2,126 stars today"
+      "stars_today": "2,118 stars today"
     },
     {
       "name": "shanraisshan/claude-code-best-practice",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
-      "stars_today": "899 stars today"
+      "stars_today": "753 stars today"
     },
     {
       "name": "mattpocock/skills",
@@ -45,13 +45,13 @@
       "name": "BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
-      "stars_today": "2,615 stars today"
+      "stars_today": "2,614 stars today"
     },
     {
       "name": "Zaneris/passenger",
       "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
       "language": "C#",
-      "stars_today": "521 stars today"
+      "stars_today": "523 stars today"
     },
     {
       "name": "horizon-rust/horizon",
@@ -63,7 +63,7 @@
       "name": "jamwithai/production-agentic-rag-course",
       "description": "No description",
       "language": "Python",
-      "stars_today": "170 stars today"
+      "stars_today": "173 stars today"
     },
     {
       "name": "vllm-project/vllm-ascend",
@@ -75,13 +75,13 @@
       "name": "aquasecurity/trivy",
       "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "language": "Go",
-      "stars_today": "77 stars today"
+      "stars_today": "48 stars today"
     },
     {
       "name": "gofiber/fiber",
       "description": "⚡️ Express inspired web framework written in Go",
       "language": "Go",
-      "stars_today": "124 stars today"
+      "stars_today": "33 stars today"
     }
   ]
 }

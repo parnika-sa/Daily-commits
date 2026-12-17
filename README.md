@@ -2,26 +2,26 @@
 
 > Evidence-first dashboard powered by GitHub Trending, Hacker News, and CoinGecko snapshots.
 
-**Last Meaningful Data Update (UTC):** `2026-12-16 18:12:34 UTC`
+**Last Meaningful Data Update (UTC):** `2026-12-17 00:02:45 UTC`
 **Commit Policy:** `Commit only when tracked content changes`
 
 ## 📌 Today at a Glance
 
 - Top GitHub repo: **openai/plugins**
-- BTC: **$42,614.0** ↓ (-6.42%)
-- HN top story: **Gemini Titanium**
+- BTC: **$44,018.0** ↓ (-0.51%)
+- HN top story: **The end of Anna's Archive**
 
 ## 🔐 Data Freshness and Integrity
 
 | Source | Items | Last Fetch (UTC) | Hash | Change Summary |
 | :--- | ---: | :--- | :--- | :--- |
-| GitHub Trending | 12 | 2026-12-16 18:12:33 UTC | `c34ae0006634` | +12 new repos, top changed: yes |
-| Hacker News | 5 | 2026-12-16 18:12:34 UTC | `375955c0f68a` | +5 new stories, top changed: yes |
-| Crypto | 4 | 2026-12-16 18:12:33 UTC | `cf14da9542a5` | 4 assets moved, biggest mover: ethereum |
+| GitHub Trending | 12 | 2026-12-17 00:02:44 UTC | `9c91a4e74de8` | +0 new repos, top changed: no |
+| Hacker News | 5 | 2026-12-17 00:02:45 UTC | `cfe56ba937cd` | +5 new stories, top changed: yes |
+| Crypto | 4 | 2026-12-17 00:02:44 UTC | `89fb3cd873c5` | 4 assets moved, biggest mover: ethereum |
 
 ## 🧭 Change Summary
 
-- GitHub: +12 new repos, top changed: yes
+- GitHub: +0 new repos, top changed: no
 - Hacker News: +5 new stories, top changed: yes
 - Crypto: 4 assets moved, biggest mover: ethereum
 
@@ -29,12 +29,12 @@
 
 | Metric | Value |
 | :--- | :--- |
-| Date (IST) | `2026-12-16` |
-| Commits Today | `2` / `100` |
-| Remaining Today | `98` |
-| Progress | `░░░░░░░░░░░░░░░░░░░░` 2% |
-| Streak | `124` day(s) |
-| Last Commit (IST) | `2026-12-16 12:58:31 IST` |
+| Date (IST) | `2026-12-17` |
+| Commits Today | `1` / `100` |
+| Remaining Today | `99` |
+| Progress | `░░░░░░░░░░░░░░░░░░░░` 1% |
+| Streak | `0` day(s) |
+| Last Commit (IST) | `2026-12-16 23:42:34 IST` |
 | Count Source | `git-history` |
 | Status | 🔄 `on-track` |
 
@@ -42,45 +42,45 @@
 
 | Date | Commits | Progress |
 | :--- | :--- | :--- |
-| 2026-12-10 | 2 | `░░░░░░░░░░░░░░░░░░░░` 2% |
 | 2026-12-11 | 2 | `░░░░░░░░░░░░░░░░░░░░` 2% |
 | 2026-12-12 | 1 | `░░░░░░░░░░░░░░░░░░░░` 1% |
 | 2026-12-13 | 2 | `░░░░░░░░░░░░░░░░░░░░` 2% |
 | 2026-12-14 | 1 | `░░░░░░░░░░░░░░░░░░░░` 1% |
 | 2026-12-15 | 2 | `░░░░░░░░░░░░░░░░░░░░` 2% |
 | 2026-12-16 | 2 | `░░░░░░░░░░░░░░░░░░░░` 2% |
+| 2026-12-17 | 1 | `░░░░░░░░░░░░░░░░░░░░` 1% |
 
 ## 💰 Crypto Snapshot
 
 | Asset | Price (USD) | 24h Change | Trend |
 | :--- | ---: | ---: | :---: |
-| Bitcoin | $42,614.0 | -6.42% | 🔴 |
-| Ethereum | $1,314.64 | -6.97% | 🔴 |
-| Solana | $53.11 | -5.66% | 🔴 |
-| Bnb | $417.76 | -4.44% | 🔴 |
+| Bitcoin | $44,018.0 | -0.51% | 🔴 |
+| Ethereum | $1,359.62 | -1.32% | 🔴 |
+| Solana | $54.17 | -1.08% | 🔴 |
+| Bnb | $430.07 | -0.01% | 🔴 |
 
 ## 🚀 Top Trending Repositories
 
 | Repository | Language | ⭐ Today | About |
 | :--- | :--- | ---: | :--- |
-| [openai/plugins](https://github.com/openai/plugins) | JavaScript | 621 stars today | OpenAI Plugins |
-| [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | Rust | 830 stars today | A fast, native Microsoft Teams chat client. |
-| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | TypeScript | 2,126 stars today | Open-source AI video editor: edit your own footage, or create and remake any vid… |
-| [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | HTML | 899 stars today | from vibe coding to agentic engineering - practice makes claude perfect |
+| [openai/plugins](https://github.com/openai/plugins) | JavaScript | 620 stars today | OpenAI Plugins |
+| [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | Rust | 825 stars today | A fast, native Microsoft Teams chat client. |
+| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | TypeScript | 2,118 stars today | Open-source AI video editor: edit your own footage, or create and remake any vid… |
+| [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | HTML | 753 stars today | from vibe coding to agentic engineering - practice makes claude perfect |
 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | 1,313 stars today | Skills for Real Engineers. Straight from my .agents directory. |
-| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Python | 2,615 stars today | Autonomous Hacking Agent for Red Team |
-| [Zaneris/passenger](https://github.com/Zaneris/passenger) | C# | 521 stars today | An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and … |
+| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Python | 2,614 stars today | Autonomous Hacking Agent for Red Team |
+| [Zaneris/passenger](https://github.com/Zaneris/passenger) | C# | 523 stars today | An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and … |
 | [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | Rust | 1,040 stars today | Minecraft 26.3 rewritten in Rust. |
 
 ## 📰 Top Hacker News Stories
 
 | Story | Score | 💬 |
 | :--- | ---: | ---: |
-| [Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/) | 338 | 164 |
-| [Micron and Apple expand partnership with American-made memory](https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/) | 232 | 87 |
-| [Allstate has been attacked almost continuously by AI tools](https://www.allstate.com/serviceupdate) | 174 | 111 |
-| [Opensky – Open-source alternative to OpenAI Skydive](https://github.com/saadkamal/opensky) | 192 | 60 |
-| [AI Undermines Decades of Research on Effective Problem Solving](https://www.fast.ai/posts/2026-12-09-problem-finding/) | 55 | 17 |
+| [The end of Anna's Archive](https://annas-archive.gl/) | 2056 | 469 |
+| [Own Your Phone Initiative](https://www.ownyourphone.org/) | 567 | 185 |
+| [I don't want your goddamn Claude output](https://news.ycombinator.com/item?id=50927814) | 157 | 37 |
+| [Gemini Live 1 and Gemini Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/) | 205 | 83 |
+| [Tapping Don't Allow did not stop an app from accessing camera in iOS](https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/) | 292 | 81 |
 
 ---
 > This README is generated by automation scripts in `scripts/`.
