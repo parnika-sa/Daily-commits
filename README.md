@@ -2,13 +2,13 @@
 
 > Evidence-first dashboard powered by GitHub Trending, Hacker News, and CoinGecko snapshots.
 
-**Last Meaningful Data Update (UTC):** `2026-12-17 05:43:44 UTC`
+**Last Meaningful Data Update (UTC):** `2026-12-17 17:28:52 UTC`
 **Commit Policy:** `Commit only when tracked content changes`
 
 ## 📌 Today at a Glance
 
 - Top GitHub repo: **openai/plugins**
-- BTC: **$44,018.0** ↓ (-0.51%)
+- BTC: **$46,252.0** ↑ (+7.78%)
 - HN top story: **Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving**
 
 ## 🔐 Data Freshness and Integrity
@@ -17,7 +17,7 @@
 | :--- | ---: | :--- | :--- | :--- |
 | GitHub Trending | 12 | 2026-12-17 00:02:44 UTC | `9c91a4e74de8` | +0 new repos, top changed: no |
 | Hacker News | 5 | 2026-12-17 05:43:44 UTC | `84b034cfad94` | +3 new stories, top changed: yes |
-| Crypto | 4 | 2026-12-17 00:02:44 UTC | `89fb3cd873c5` | 4 assets moved, biggest mover: ethereum |
+| Crypto | 4 | 2026-12-17 17:28:52 UTC | `bad4cbe02af8` | 4 assets moved, biggest mover: ethereum |
 
 ## 🧭 Change Summary
 
@@ -30,11 +30,11 @@
 | Metric | Value |
 | :--- | :--- |
 | Date (IST) | `2026-12-17` |
-| Commits Today | `3` / `100` |
-| Remaining Today | `97` |
-| Progress | `░░░░░░░░░░░░░░░░░░░░` 3% |
+| Commits Today | `4` / `100` |
+| Remaining Today | `96` |
+| Progress | `░░░░░░░░░░░░░░░░░░░░` 4% |
 | Streak | `125` day(s) |
-| Last Commit (IST) | `2026-12-17 11:13:44 IST` |
+| Last Commit (IST) | `2026-12-17 17:25:37 IST` |
 | Count Source | `git-history` |
 | Status | 🔄 `on-track` |
 
@@ -48,16 +48,16 @@
 | 2026-12-14 | 1 | `░░░░░░░░░░░░░░░░░░░░` 1% |
 | 2026-12-15 | 2 | `░░░░░░░░░░░░░░░░░░░░` 2% |
 | 2026-12-16 | 2 | `░░░░░░░░░░░░░░░░░░░░` 2% |
-| 2026-12-17 | 3 | `░░░░░░░░░░░░░░░░░░░░` 3% |
+| 2026-12-17 | 4 | `░░░░░░░░░░░░░░░░░░░░` 4% |
 
 ## 💰 Crypto Snapshot
 
 | Asset | Price (USD) | 24h Change | Trend |
 | :--- | ---: | ---: | :---: |
-| Bitcoin | $44,018.0 | -0.51% | 🔴 |
-| Ethereum | $1,359.62 | -1.32% | 🔴 |
-| Solana | $54.17 | -1.08% | 🔴 |
-| Bnb | $430.07 | -0.01% | 🔴 |
+| Bitcoin | $46,252.0 | +7.78% | 🟢 |
+| Ethereum | $1,498.43 | +13.95% | 🟢 |
+| Solana | $58.17 | +8.64% | 🟢 |
+| Bnb | $445.16 | +6.26% | 🟢 |
 
 ## 🚀 Top Trending Repositories
 
