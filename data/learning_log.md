@@ -4,18 +4,19 @@ This log tracks what I explored each day through the intelligence engine.
 
 ---
 
-## 📅 2026-12-17 (last updated: 05:32 IST)
+
+## 📅 2026-12-17 (last updated: 11:13 IST)
 
 ### 🧪 Source Integrity Snapshot
 | Source | Items | Last Fetch (IST) | Hash | Change Signal |
 | :--- | ---: | :--- | :--- | :--- |
 | GitHub Trending | 12 | 2026-12-17 05:32:44 IST | 9c91a4e74de8 | +0 new repos, top changed: no |
-| Hacker News | 5 | 2026-12-17 05:32:45 IST | cfe56ba937cd | +5 new stories, top changed: yes |
+| Hacker News | 5 | 2026-12-17 11:13:44 IST | 84b034cfad94 | +3 new stories, top changed: yes |
 | Crypto | 4 | 2026-12-17 05:32:44 IST | 89fb3cd873c5 | 4 assets moved, biggest mover: ethereum |
 
 ### 🔎 What Changed Since Previous Snapshot
 - GitHub: +0 new repos, top changed: no
-- Hacker News: +5 new stories, top changed: yes
+- Hacker News: +3 new stories, top changed: yes
 - Crypto: 4 assets moved, biggest mover: ethereum
 
 ### 🚀 Trending Repos Tracked Today
@@ -31,11 +32,11 @@ This log tracks what I explored each day through the intelligence engine.
   ⭐ 1,313 stars today
 
 ### 📰 Hacker News Stories
-- [The end of Anna's Archive](https://annas-archive.gl/) — Score: 2056
-- [Own Your Phone Initiative](https://www.ownyourphone.org/) — Score: 567
-- [I don't want your goddamn Claude output](https://news.ycombinator.com/item?id=50927814) — Score: 157
-- [Gemini Live 1 and Gemini Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/) — Score: 205
-- [Tapping Don't Allow did not stop an app from accessing camera in iOS](https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/) — Score: 292
+- [Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving](https://news.ycombinator.com/item?id=50927980) — Score: 941
+- [The end of Anna's Archive](https://annas-archive.gl/) — Score: 2728
+- [Own Your Phone](https://www.ownyourphone.org/) — Score: 909
+- [Linux privilege escalation on every kernel from v4.20](https://seclists.org/oss-sec/2026/q4/1214) — Score: 254
+- [Condemn Alpöge and Anthropic's anti-scientific behavior](https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/) — Score: 46
 
 ### 💰 Crypto at Time of Update
 - Bitcoin: $44,018.0 🔴 -0.51%
@@ -44,7 +45,6 @@ This log tracks what I explored each day through the intelligence engine.
 - Bnb: $430.07 🔴 -0.01%
 
 ---
-
 ## 📅 2026-12-16 (last updated: 23:42 IST)
 
 ### 🧪 Source Integrity Snapshot
