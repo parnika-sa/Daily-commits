@@ -2,27 +2,27 @@
 
 > Evidence-first dashboard powered by GitHub Trending, Hacker News, and CoinGecko snapshots.
 
-**Last Meaningful Data Update (UTC):** `2026-12-17 21:26:09 UTC`
+**Last Meaningful Data Update (UTC):** `2026-12-18 06:02:55 UTC`
 **Commit Policy:** `Commit only when tracked content changes`
 
 ## 📌 Today at a Glance
 
 - Top GitHub repo: **openai/plugins**
-- BTC: **$45,930.0** ↑ (+4.74%)
-- HN top story: **Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving**
+- BTC: **$44,770.0** ↓ (-0.43%)
+- HN top story: **The Hacker News community in your city**
 
 ## 🔐 Data Freshness and Integrity
 
 | Source | Items | Last Fetch (UTC) | Hash | Change Summary |
 | :--- | ---: | :--- | :--- | :--- |
-| GitHub Trending | 12 | 2026-12-17 00:02:44 UTC | `9c91a4e74de8` | +0 new repos, top changed: no |
-| Hacker News | 5 | 2026-12-17 05:43:44 UTC | `84b034cfad94` | +3 new stories, top changed: yes |
-| Crypto | 4 | 2026-12-17 21:26:09 UTC | `77eda2dc091e` | 4 assets moved, biggest mover: ethereum |
+| GitHub Trending | 11 | 2026-12-18 06:02:54 UTC | `2a23049e29e6` | +3 new repos, top changed: no |
+| Hacker News | 5 | 2026-12-18 06:02:55 UTC | `e6b713e25159` | +5 new stories, top changed: yes |
+| Crypto | 4 | 2026-12-18 06:02:54 UTC | `11f7bb7142cc` | 4 assets moved, biggest mover: ethereum |
 
 ## 🧭 Change Summary
 
-- GitHub: +0 new repos, top changed: no
-- Hacker News: +3 new stories, top changed: yes
+- GitHub: +3 new repos, top changed: no
+- Hacker News: +5 new stories, top changed: yes
 - Crypto: 4 assets moved, biggest mover: ethereum
 
 ## 🩺 Engine Health
@@ -30,11 +30,11 @@
 | Metric | Value |
 | :--- | :--- |
 | Date (IST) | `2026-12-18` |
-| Commits Today | `2` / `100` |
-| Remaining Today | `98` |
-| Progress | `░░░░░░░░░░░░░░░░░░░░` 2% |
+| Commits Today | `3` / `100` |
+| Remaining Today | `97` |
+| Progress | `░░░░░░░░░░░░░░░░░░░░` 3% |
 | Streak | `126` day(s) |
-| Last Commit (IST) | `2026-12-18 02:56:09 IST` |
+| Last Commit (IST) | `2026-12-18 06:22:00 IST` |
 | Count Source | `git-history` |
 | Status | 🔄 `on-track` |
 
@@ -48,39 +48,39 @@
 | 2026-12-15 | 2 | `░░░░░░░░░░░░░░░░░░░░` 2% |
 | 2026-12-16 | 2 | `░░░░░░░░░░░░░░░░░░░░` 2% |
 | 2026-12-17 | 4 | `░░░░░░░░░░░░░░░░░░░░` 4% |
-| 2026-12-18 | 2 | `░░░░░░░░░░░░░░░░░░░░` 2% |
+| 2026-12-18 | 3 | `░░░░░░░░░░░░░░░░░░░░` 3% |
 
 ## 💰 Crypto Snapshot
 
 | Asset | Price (USD) | 24h Change | Trend |
 | :--- | ---: | ---: | :---: |
-| Bitcoin | $45,930.0 | +4.74% | 🟢 |
-| Ethereum | $1,487.96 | +10.26% | 🟢 |
-| Solana | $57.9 | +7.37% | 🟢 |
-| Bnb | $445.64 | +4.53% | 🟢 |
+| Bitcoin | $44,770.0 | -0.43% | 🔴 |
+| Ethereum | $1,430.83 | +2.20% | 🟢 |
+| Solana | $55.62 | +0.06% | 🟢 |
+| Bnb | $431.96 | -0.38% | 🔴 |
 
 ## 🚀 Top Trending Repositories
 
 | Repository | Language | ⭐ Today | About |
 | :--- | :--- | ---: | :--- |
-| [openai/plugins](https://github.com/openai/plugins) | JavaScript | 620 stars today | OpenAI Plugins |
-| [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | Rust | 825 stars today | A fast, native Microsoft Teams chat client. |
-| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | TypeScript | 2,118 stars today | Open-source AI video editor: edit your own footage, or create and remake any vid… |
-| [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | HTML | 753 stars today | from vibe coding to agentic engineering - practice makes claude perfect |
-| [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | 1,313 stars today | Skills for Real Engineers. Straight from my .agents directory. |
-| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Python | 2,614 stars today | Autonomous Hacking Agent for Red Team |
-| [Zaneris/passenger](https://github.com/Zaneris/passenger) | C# | 523 stars today | An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and … |
-| [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | Rust | 1,040 stars today | Minecraft 26.3 rewritten in Rust. |
+| [openai/plugins](https://github.com/openai/plugins) | JavaScript | 1,248 stars today | OpenAI Plugins |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | 1,347 stars today | Skills for Real Engineers. Straight from my .agents directory. |
+| [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | HTML | 1,265 stars today | from vibe coding to agentic engineering - practice makes claude perfect |
+| [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | Python | 265 stars today | Skills for the Gemini API, SDK and model/agent interactions |
+| [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | Rust | 670 stars today | A fast, native Microsoft Teams chat client. |
+| [gofiber/fiber](https://github.com/gofiber/fiber) | Go | 385 stars today | ⚡️ Express inspired web framework written in Go |
+| [commaai/openpilot](https://github.com/commaai/openpilot) | Python | 218 stars today | openpilot is an operating system for robotics. Currently, it upgrades the driver… |
+| [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | Go | 369 stars today | Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes… |
 
 ## 📰 Top Hacker News Stories
 
 | Story | Score | 💬 |
 | :--- | ---: | ---: |
-| [Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving](https://news.ycombinator.com/item?id=50927980) | 941 | 382 |
-| [The end of Anna's Archive](https://annas-archive.gl/) | 2728 | 667 |
-| [Own Your Phone](https://www.ownyourphone.org/) | 909 | 264 |
-| [Linux privilege escalation on every kernel from v4.20](https://seclists.org/oss-sec/2026/q4/1214) | 254 | 88 |
-| [Condemn Alpöge and Anthropic's anti-scientific behavior](https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/) | 46 | 23 |
+| [The Hacker News community in your city](https://meet.hn) | 58 | 18 |
+| [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/) | 1169 | 314 |
+| [Bill C-22's passage is a generational mistake](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake) | 1404 | 391 |
+| [Gmail "Send as" for third-party accounts is staying](https://support.google.com/mail/answer/17101213?hl=en) | 188 | 91 |
+| [Goodbye Electron: Native desktop and web on Rune](https://opencode.ai/changelog/v2.6.0) | 885 | 515 |
 
 ---
 > This README is generated by automation scripts in `scripts/`.
