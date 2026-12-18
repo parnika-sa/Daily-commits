@@ -2,49 +2,49 @@
   "meta": {
     "schema_version": 2,
     "source_url": "https://hacker-news.firebaseio.com/v0/topstories.json",
-    "fetched_at_utc": "2026-12-18 06:02:55 UTC",
-    "fetched_at_ist": "2026-12-18 11:32:55 IST",
+    "fetched_at_utc": "2026-12-18 12:34:17 UTC",
+    "fetched_at_ist": "2026-12-18 18:04:17 IST",
     "item_count": 5,
-    "content_hash": "e6b713e251596f21a0c7f08397a66e273c2d01b9743fed1ef6dce9cb85e9772c",
-    "previous_hash": "84b034cfad94c73064ba864310d0b767942cd0e8eaf9da93d0a8440971b44a52",
-    "new_story_ids_vs_previous": 5,
+    "content_hash": "40e87f53faaf0e2188537d3da92c7cb3ff5ec655457e3e6569e83f8c936c71a9",
+    "previous_hash": "e6b713e251596f21a0c7f08397a66e273c2d01b9743fed1ef6dce9cb85e9772c",
+    "new_story_ids_vs_previous": 3,
     "top_story_changed": true
   },
   "stories": [
     {
+      "id": 50950000,
+      "title": "IP address retention by ISPs approved in Germany",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+      "score": 119,
+      "comments": 71
+    },
+    {
+      "id": 50948647,
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "score": 143,
+      "comments": 47
+    },
+    {
       "id": 50947153,
       "title": "The Hacker News community in your city",
       "url": "https://meet.hn",
-      "score": 58,
-      "comments": 18
+      "score": 511,
+      "comments": 178
+    },
+    {
+      "id": 50947421,
+      "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "score": 334,
+      "comments": 88
     },
     {
       "id": 50940325,
       "title": "Mistral 5 Nano and Flash",
       "url": "https://mistral.ai/news/mistral-5/",
-      "score": 1169,
-      "comments": 314
-    },
-    {
-      "id": 50936183,
-      "title": "Bill C-22's passage is a generational mistake",
-      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
-      "score": 1404,
-      "comments": 391
-    },
-    {
-      "id": 50931799,
-      "title": "Gmail \"Send as\" for third-party accounts is staying",
-      "url": "https://support.google.com/mail/answer/17101213?hl=en",
-      "score": 188,
-      "comments": 91
-    },
-    {
-      "id": 50936753,
-      "title": "Goodbye Electron: Native desktop and web on Rune",
-      "url": "https://opencode.ai/changelog/v2.6.0",
-      "score": 885,
-      "comments": 515
+      "score": 1448,
+      "comments": 354
     }
   ]
 }
