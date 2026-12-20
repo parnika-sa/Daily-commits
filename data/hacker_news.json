@@ -2,49 +2,49 @@
   "meta": {
     "schema_version": 2,
     "source_url": "https://hacker-news.firebaseio.com/v0/topstories.json",
-    "fetched_at_utc": "2026-12-20 17:30:10 UTC",
-    "fetched_at_ist": "2026-12-20 23:00:10 IST",
+    "fetched_at_utc": "2026-12-20 20:38:38 UTC",
+    "fetched_at_ist": "2026-12-21 02:08:38 IST",
     "item_count": 5,
-    "content_hash": "9e78b148c970fd49558b768fcd1d4b8329d81c89c779ae29a5a35edd1453761c",
-    "previous_hash": "c2c8f5cd942170a78aeffa77eb9914e58b09506241ea890c3df996c46d12e8f7",
-    "new_story_ids_vs_previous": 3,
+    "content_hash": "fa0191f0b99cbab4ed8d3f519c317fbd0e5a88dabde34380564cbb1314b872ee",
+    "previous_hash": "9e78b148c970fd49558b768fcd1d4b8329d81c89c779ae29a5a35edd1453761c",
+    "new_story_ids_vs_previous": 4,
     "top_story_changed": true
   },
   "stories": [
     {
-      "id": 50978627,
-      "title": "It's already too late",
-      "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
-      "score": 177,
-      "comments": 119
+      "id": 50979897,
+      "title": "3FS: High Performance Distributed Filesystem",
+      "url": "https://github.com/deepseek-ai/3fs",
+      "score": 149,
+      "comments": 32
+    },
+    {
+      "id": 50952276,
+      "title": "Mistral 5 Architecture Notes",
+      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "score": 181,
+      "comments": 15
+    },
+    {
+      "id": 50977627,
+      "title": "Ask HN: What are your predictions for 2027?",
+      "url": "https://news.ycombinator.com/item?id=50977627",
+      "score": 169,
+      "comments": 359
+    },
+    {
+      "id": 50979750,
+      "title": "A 17 year old macOS bug",
+      "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+      "score": 74,
+      "comments": 4
     },
     {
       "id": 50975131,
       "title": "Show HN: A web browser for going down rabbit holes",
       "url": "https://news.ycombinator.com/item?id=50975131",
-      "score": 265,
-      "comments": 134
-    },
-    {
-      "id": 50976255,
-      "title": "Block Anthropic traffic from your websites",
-      "url": "https://github.com/LEXUGE/robotic",
-      "score": 1000,
-      "comments": 417
-    },
-    {
-      "id": 50974454,
-      "title": "TypeScript's new Content Mapper API is a big deal",
-      "url": "https://colinhacks.com/essays/typescript-content-mappers",
-      "score": 408,
-      "comments": 107
-    },
-    {
-      "id": 50977830,
-      "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
-      "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
-      "score": 23,
-      "comments": 2
+      "score": 364,
+      "comments": 164
     }
   ]
 }
