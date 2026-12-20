@@ -2,49 +2,49 @@
   "meta": {
     "schema_version": 2,
     "source_url": "https://hacker-news.firebaseio.com/v0/topstories.json",
-    "fetched_at_utc": "2026-12-20 12:43:04 UTC",
-    "fetched_at_ist": "2026-12-20 18:13:04 IST",
+    "fetched_at_utc": "2026-12-20 17:30:10 UTC",
+    "fetched_at_ist": "2026-12-20 23:00:10 IST",
     "item_count": 5,
-    "content_hash": "c2c8f5cd942170a78aeffa77eb9914e58b09506241ea890c3df996c46d12e8f7",
-    "previous_hash": "40e87f53faaf0e2188537d3da92c7cb3ff5ec655457e3e6569e83f8c936c71a9",
-    "new_story_ids_vs_previous": 5,
+    "content_hash": "9e78b148c970fd49558b768fcd1d4b8329d81c89c779ae29a5a35edd1453761c",
+    "previous_hash": "c2c8f5cd942170a78aeffa77eb9914e58b09506241ea890c3df996c46d12e8f7",
+    "new_story_ids_vs_previous": 3,
     "top_story_changed": true
   },
   "stories": [
     {
+      "id": 50978627,
+      "title": "It's already too late",
+      "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+      "score": 177,
+      "comments": 119
+    },
+    {
       "id": 50975131,
       "title": "Show HN: A web browser for going down rabbit holes",
       "url": "https://news.ycombinator.com/item?id=50975131",
-      "score": 109,
-      "comments": 62
+      "score": 265,
+      "comments": 134
+    },
+    {
+      "id": 50976255,
+      "title": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
+      "score": 1000,
+      "comments": 417
     },
     {
       "id": 50974454,
       "title": "TypeScript's new Content Mapper API is a big deal",
       "url": "https://colinhacks.com/essays/typescript-content-mappers",
-      "score": 235,
-      "comments": 61
+      "score": 408,
+      "comments": 107
     },
     {
-      "id": 50945257,
-      "title": "We Still Need to Memorise",
-      "url": "https://www.dcaulfield.com/memorisation-chatgpt",
-      "score": 60,
-      "comments": 27
-    },
-    {
-      "id": 50929628,
-      "title": "The reconstructed Simula 1986 standard is now available",
-      "url": "https://news.ycombinator.com/item?id=50929628",
-      "score": 98,
-      "comments": 5
-    },
-    {
-      "id": 50939404,
-      "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
-      "url": "https://mightycamera.com/pro",
-      "score": 27,
-      "comments": 5
+      "id": 50977830,
+      "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
+      "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
+      "score": 23,
+      "comments": 2
     }
   ]
 }
