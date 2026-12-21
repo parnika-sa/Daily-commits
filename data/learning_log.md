@@ -5,19 +5,20 @@ This log tracks what I explored each day through the intelligence engine.
 ---
 
 
-## 📅 2026-12-21 (last updated: 02:08 IST)
+
+## 📅 2026-12-21 (last updated: 08:46 IST)
 
 ### 🧪 Source Integrity Snapshot
 | Source | Items | Last Fetch (IST) | Hash | Change Signal |
 | :--- | ---: | :--- | :--- | :--- |
 | GitHub Trending | 11 | 2026-12-18 11:32:54 IST | 2a23049e29e6 | +3 new repos, top changed: no |
 | Hacker News | 5 | 2026-12-21 02:08:38 IST | fa0191f0b99c | +4 new stories, top changed: yes |
-| Crypto | 4 | 2026-12-20 11:51:18 IST | 339208187d1e | 4 assets moved, biggest mover: solana |
+| Crypto | 4 | 2026-12-21 08:46:13 IST | 9f3561633a83 | 4 assets moved, biggest mover: ethereum |
 
 ### 🔎 What Changed Since Previous Snapshot
 - GitHub: +3 new repos, top changed: no
 - Hacker News: +4 new stories, top changed: yes
-- Crypto: 4 assets moved, biggest mover: solana
+- Crypto: 4 assets moved, biggest mover: ethereum
 
 ### 🚀 Trending Repos Tracked Today
 - **[openai/plugins](https://github.com/openai/plugins)** (JavaScript) — OpenAI Plugins  
@@ -39,10 +40,10 @@ This log tracks what I explored each day through the intelligence engine.
 - [Show HN: A web browser for going down rabbit holes](https://news.ycombinator.com/item?id=50975131) — Score: 364
 
 ### 💰 Crypto at Time of Update
-- Bitcoin: $46,571.0 🔴 -0.76%
-- Ethereum: $1,548.89 🔴 -0.93%
-- Solana: $59.41 🔴 -1.32%
-- Bnb: $451.09 🔴 -0.37%
+- Bitcoin: $45,735.0 🔴 -1.26%
+- Ethereum: $1,506.61 🔴 -2.15%
+- Solana: $59.05 🔴 -0.02%
+- Bnb: $445.55 🔴 -0.69%
 
 ---
 ## 📅 2026-12-20 (last updated: 23:00 IST)
