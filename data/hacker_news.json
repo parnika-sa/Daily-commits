@@ -2,49 +2,49 @@
   "meta": {
     "schema_version": 2,
     "source_url": "https://hacker-news.firebaseio.com/v0/topstories.json",
-    "fetched_at_utc": "2026-12-20 20:38:38 UTC",
-    "fetched_at_ist": "2026-12-21 02:08:38 IST",
+    "fetched_at_utc": "2026-12-22 21:36:35 UTC",
+    "fetched_at_ist": "2026-12-23 03:06:35 IST",
     "item_count": 5,
-    "content_hash": "fa0191f0b99cbab4ed8d3f519c317fbd0e5a88dabde34380564cbb1314b872ee",
-    "previous_hash": "9e78b148c970fd49558b768fcd1d4b8329d81c89c779ae29a5a35edd1453761c",
-    "new_story_ids_vs_previous": 4,
+    "content_hash": "cb866fe48ed13e62c9332d38a169dcea93920c6fd21def3edbc1e9bfd93bfb32",
+    "previous_hash": "fa0191f0b99cbab4ed8d3f519c317fbd0e5a88dabde34380564cbb1314b872ee",
+    "new_story_ids_vs_previous": 5,
     "top_story_changed": true
   },
   "stories": [
     {
-      "id": 50979897,
-      "title": "3FS: High Performance Distributed Filesystem",
-      "url": "https://github.com/deepseek-ai/3fs",
-      "score": 149,
-      "comments": 32
+      "id": 51012156,
+      "title": "Starship Caught",
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "score": 485,
+      "comments": 227
     },
     {
-      "id": 50952276,
-      "title": "Mistral 5 Architecture Notes",
-      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
-      "score": 181,
-      "comments": 15
+      "id": 51008586,
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "score": 1055,
+      "comments": 216
     },
     {
-      "id": 50977627,
-      "title": "Ask HN: What are your predictions for 2027?",
-      "url": "https://news.ycombinator.com/item?id=50977627",
-      "score": 169,
-      "comments": 359
+      "id": 51012951,
+      "title": "OpenRouter Introduces \"Verified ZDR\"",
+      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+      "score": 120,
+      "comments": 41
     },
     {
-      "id": 50979750,
-      "title": "A 17 year old macOS bug",
-      "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
-      "score": 74,
-      "comments": 4
+      "id": 51008888,
+      "title": "Tell HN: Upvote interesting stories on /newest",
+      "url": "https://news.ycombinator.com/item?id=51008888",
+      "score": 142,
+      "comments": 16
     },
     {
-      "id": 50975131,
-      "title": "Show HN: A web browser for going down rabbit holes",
-      "url": "https://news.ycombinator.com/item?id=50975131",
-      "score": 364,
-      "comments": 164
+      "id": 51013474,
+      "title": "AI is worse for the climate than previously known, studies find",
+      "url": "https://skepticalscience.com/ai-worse-for-climate.html",
+      "score": 44,
+      "comments": 5
     }
   ]
 }
