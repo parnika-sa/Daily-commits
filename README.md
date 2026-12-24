@@ -2,13 +2,13 @@
 
 > Evidence-first dashboard powered by GitHub Trending, Hacker News, and CoinGecko snapshots.
 
-**Last Meaningful Data Update (UTC):** `2026-12-24 07:22:03 UTC`
+**Last Meaningful Data Update (UTC):** `2026-12-24 20:28:16 UTC`
 **Commit Policy:** `Commit only when tracked content changes`
 
 ## 📌 Today at a Glance
 
 - Top GitHub repo: **openai/plugins**
-- BTC: **$47,694.0** ↑ (+0.72%)
+- BTC: **$48,346.0** ↑ (+2.60%)
 - HN top story: **Starship Caught**
 
 ## 🔐 Data Freshness and Integrity
@@ -17,24 +17,24 @@
 | :--- | ---: | :--- | :--- | :--- |
 | GitHub Trending | 11 | 2026-12-18 06:02:54 UTC | `2a23049e29e6` | +3 new repos, top changed: no |
 | Hacker News | 5 | 2026-12-23 01:44:22 UTC | `ca2d469e535a` | +1 new stories, top changed: no |
-| Crypto | 4 | 2026-12-24 07:22:03 UTC | `74472a450250` | 4 assets moved, biggest mover: solana |
+| Crypto | 4 | 2026-12-24 20:28:16 UTC | `460b309ec7da` | 4 assets moved, biggest mover: bitcoin |
 
 ## 🧭 Change Summary
 
 - GitHub: +3 new repos, top changed: no
 - Hacker News: +1 new stories, top changed: no
-- Crypto: 4 assets moved, biggest mover: solana
+- Crypto: 4 assets moved, biggest mover: bitcoin
 
 ## 🩺 Engine Health
 
 | Metric | Value |
 | :--- | :--- |
-| Date (IST) | `2026-12-24` |
-| Commits Today | `4` / `100` |
-| Remaining Today | `96` |
-| Progress | `░░░░░░░░░░░░░░░░░░░░` 4% |
-| Streak | `131` day(s) |
-| Last Commit (IST) | `2026-12-24 12:52:03 IST` |
+| Date (IST) | `2026-12-25` |
+| Commits Today | `1` / `100` |
+| Remaining Today | `99` |
+| Progress | `░░░░░░░░░░░░░░░░░░░░` 1% |
+| Streak | `0` day(s) |
+| Last Commit (IST) | `2026-12-24 20:28:26 IST` |
 | Count Source | `git-history` |
 | Status | 🔄 `on-track` |
 
@@ -42,22 +42,22 @@
 
 | Date | Commits | Progress |
 | :--- | :--- | :--- |
-| 2026-12-18 | 5 | `█░░░░░░░░░░░░░░░░░░░` 5% |
 | 2026-12-19 | 5 | `█░░░░░░░░░░░░░░░░░░░` 5% |
 | 2026-12-20 | 6 | `█░░░░░░░░░░░░░░░░░░░` 6% |
 | 2026-12-21 | 4 | `░░░░░░░░░░░░░░░░░░░░` 4% |
 | 2026-12-22 | 4 | `░░░░░░░░░░░░░░░░░░░░` 4% |
 | 2026-12-23 | 4 | `░░░░░░░░░░░░░░░░░░░░` 4% |
 | 2026-12-24 | 4 | `░░░░░░░░░░░░░░░░░░░░` 4% |
+| 2026-12-25 | 1 | `░░░░░░░░░░░░░░░░░░░░` 1% |
 
 ## 💰 Crypto Snapshot
 
 | Asset | Price (USD) | 24h Change | Trend |
 | :--- | ---: | ---: | :---: |
-| Bitcoin | $47,694.0 | +0.72% | 🟢 |
-| Ethereum | $1,543.41 | +1.33% | 🟢 |
-| Solana | $59.6 | +1.41% | 🟢 |
-| Bnb | $457.04 | +1.30% | 🟢 |
+| Bitcoin | $48,346.0 | +2.60% | 🟢 |
+| Ethereum | $1,538.33 | +1.46% | 🟢 |
+| Solana | $59.93 | +1.20% | 🟢 |
+| Bnb | $457.32 | +0.90% | 🟢 |
 
 ## 🚀 Top Trending Repositories
 
