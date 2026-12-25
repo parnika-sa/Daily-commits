@@ -4,18 +4,19 @@ This log tracks what I explored each day through the intelligence engine.
 
 ---
 
-## 📅 2026-12-25 (last updated: 01:58 IST)
+
+## 📅 2026-12-25 (last updated: 06:02 IST)
 
 ### 🧪 Source Integrity Snapshot
 | Source | Items | Last Fetch (IST) | Hash | Change Signal |
 | :--- | ---: | :--- | :--- | :--- |
 | GitHub Trending | 11 | 2026-12-18 11:32:54 IST | 2a23049e29e6 | +3 new repos, top changed: no |
-| Hacker News | 5 | 2026-12-23 07:14:22 IST | ca2d469e535a | +1 new stories, top changed: no |
+| Hacker News | 5 | 2026-12-25 06:02:26 IST | ecff699ddede | +5 new stories, top changed: yes |
 | Crypto | 4 | 2026-12-25 01:58:16 IST | 460b309ec7da | 4 assets moved, biggest mover: bitcoin |
 
 ### 🔎 What Changed Since Previous Snapshot
 - GitHub: +3 new repos, top changed: no
-- Hacker News: +1 new stories, top changed: no
+- Hacker News: +5 new stories, top changed: yes
 - Crypto: 4 assets moved, biggest mover: bitcoin
 
 ### 🚀 Trending Repos Tracked Today
@@ -31,11 +32,11 @@ This log tracks what I explored each day through the intelligence engine.
   ⭐ 670 stars today
 
 ### 📰 Hacker News Stories
-- [Starship Caught](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt) — Score: 994
-- [Tell HN: Upvote interesting stories on /newest](https://news.ycombinator.com/item?id=51008888) — Score: 463
-- [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/) — Score: 1295
-- [OpenRouter Introduces "Verified ZDR"](https://openrouter.ai/blog/announcements/verified-zdr/) — Score: 337
-- [A woman who mapped the moon](https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/) — Score: 47
+- [Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight) — Score: 907
+- [Getting Started with Open Models](https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0) — Score: 611
+- [Backdoor in upstream anacron since Dec 2025](https://www.openwall.com/lists/oss-security/2026/12/24/12) — Score: 254
+- [A full 0-click AirDrop chain from a TLS bug](https://calif.io/research/airdrop) — Score: 91
+- [An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs](https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/) — Score: 393
 
 ### 💰 Crypto at Time of Update
 - Bitcoin: $48,346.0 🟢 +2.60%
@@ -44,9 +45,6 @@ This log tracks what I explored each day through the intelligence engine.
 - Bnb: $457.32 🟢 +0.90%
 
 ---
-
-
-
 ## 📅 2026-12-24 (last updated: 12:52 IST)
 
 ### 🧪 Source Integrity Snapshot
