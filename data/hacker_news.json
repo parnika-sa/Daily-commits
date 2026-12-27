@@ -2,49 +2,49 @@
   "meta": {
     "schema_version": 2,
     "source_url": "https://hacker-news.firebaseio.com/v0/topstories.json",
-    "fetched_at_utc": "2026-12-27 03:35:21 UTC",
-    "fetched_at_ist": "2026-12-27 09:05:21 IST",
+    "fetched_at_utc": "2026-12-27 10:42:48 UTC",
+    "fetched_at_ist": "2026-12-27 16:12:48 IST",
     "item_count": 5,
-    "content_hash": "2755e54f87482eec0e20a119eae91cebaf03f698b10de7b6fb3bd832e85b9620",
-    "previous_hash": "d510a189937d742f9a737748b69554a51b12dfeee78a31b8b8ae913fac5616c6",
-    "new_story_ids_vs_previous": 3,
-    "top_story_changed": false
+    "content_hash": "b2fab94e9e61b79cbb02a23d5a3c98543b705e024cffd6e11fa2a352b079d993",
+    "previous_hash": "2755e54f87482eec0e20a119eae91cebaf03f698b10de7b6fb3bd832e85b9620",
+    "new_story_ids_vs_previous": 4,
+    "top_story_changed": true
   },
   "stories": [
+    {
+      "id": 51071146,
+      "title": "Dav1d 1.6.0 Concorde",
+      "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+      "score": 128,
+      "comments": 20
+    },
     {
       "id": 51062875,
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "score": 837,
-      "comments": 356
+      "score": 1048,
+      "comments": 405
     },
     {
-      "id": 51066798,
-      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
-      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
-      "score": 134,
-      "comments": 28
+      "id": 51065904,
+      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+      "score": 330,
+      "comments": 24
     },
     {
-      "id": 51061881,
-      "title": "Tell HN: Everyone is building something and no one is using anything",
-      "url": "https://news.ycombinator.com/item?id=51061881",
-      "score": 1418,
-      "comments": 1018
+      "id": 51072023,
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "score": 69,
+      "comments": 26
     },
     {
-      "id": 51066416,
-      "title": "UK Pirate Radio – Archive of British pirate radio stations",
-      "url": "https://ukpirateradio.co.uk/",
-      "score": 142,
-      "comments": 41
-    },
-    {
-      "id": 51055663,
-      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
-      "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
-      "score": 272,
-      "comments": 65
+      "id": 51070087,
+      "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
+      "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+      "score": 103,
+      "comments": 123
     }
   ]
 }

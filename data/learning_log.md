@@ -6,18 +6,19 @@ This log tracks what I explored each day through the intelligence engine.
 
 
 
-## 📅 2026-12-27 (last updated: 09:05 IST)
+
+## 📅 2026-12-27 (last updated: 16:12 IST)
 
 ### 🧪 Source Integrity Snapshot
 | Source | Items | Last Fetch (IST) | Hash | Change Signal |
 | :--- | ---: | :--- | :--- | :--- |
 | GitHub Trending | 11 | 2026-12-18 11:32:54 IST | 2a23049e29e6 | +3 new repos, top changed: no |
-| Hacker News | 5 | 2026-12-27 09:05:21 IST | 2755e54f8748 | +3 new stories, top changed: no |
+| Hacker News | 5 | 2026-12-27 16:12:48 IST | b2fab94e9e61 | +4 new stories, top changed: yes |
 | Crypto | 4 | 2026-12-27 01:59:00 IST | bc2ad7b13945 | 4 assets moved, biggest mover: solana |
 
 ### 🔎 What Changed Since Previous Snapshot
 - GitHub: +3 new repos, top changed: no
-- Hacker News: +3 new stories, top changed: no
+- Hacker News: +4 new stories, top changed: yes
 - Crypto: 4 assets moved, biggest mover: solana
 
 ### 🚀 Trending Repos Tracked Today
@@ -33,11 +34,11 @@ This log tracks what I explored each day through the intelligence engine.
   ⭐ 670 stars today
 
 ### 📰 Hacker News Stories
-- [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap) — Score: 837
-- [Is buffer overflow detection already clean in Qwen3-32B?](https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b) — Score: 134
-- [Tell HN: Everyone is building something and no one is using anything](https://news.ycombinator.com/item?id=51061881) — Score: 1418
-- [UK Pirate Radio – Archive of British pirate radio stations](https://ukpirateradio.co.uk/) — Score: 142
-- [Pill designed to remove radioactive metals well tolerated in first human trial](https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial) — Score: 272
+- [Dav1d 1.6.0 Concorde](https://jbkempf.com/blog/2026/dav1d-1.6.0/) — Score: 128
+- [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap) — Score: 1048
+- [Filling arbitrary shapes with non-overlapping procedural floral patterns](https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/) — Score: 330
+- [Japan's word of the year is 'gyurareru', a term for losing your job to AI](https://www.nippon.com/en/articles/-/58275) — Score: 69
+- [Meta-review identifies what works and what doesn't, to reduce crime and violence](https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and) — Score: 103
 
 ### 💰 Crypto at Time of Update
 - Bitcoin: $49,382.0 🔴 -0.03%
