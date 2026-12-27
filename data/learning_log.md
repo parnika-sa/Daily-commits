@@ -5,18 +5,19 @@ This log tracks what I explored each day through the intelligence engine.
 ---
 
 
-## 📅 2026-12-27 (last updated: 01:59 IST)
+
+## 📅 2026-12-27 (last updated: 09:05 IST)
 
 ### 🧪 Source Integrity Snapshot
 | Source | Items | Last Fetch (IST) | Hash | Change Signal |
 | :--- | ---: | :--- | :--- | :--- |
 | GitHub Trending | 11 | 2026-12-18 11:32:54 IST | 2a23049e29e6 | +3 new repos, top changed: no |
-| Hacker News | 5 | 2026-12-26 22:14:21 IST | d510a189937d | +5 new stories, top changed: yes |
+| Hacker News | 5 | 2026-12-27 09:05:21 IST | 2755e54f8748 | +3 new stories, top changed: no |
 | Crypto | 4 | 2026-12-27 01:59:00 IST | bc2ad7b13945 | 4 assets moved, biggest mover: solana |
 
 ### 🔎 What Changed Since Previous Snapshot
 - GitHub: +3 new repos, top changed: no
-- Hacker News: +5 new stories, top changed: yes
+- Hacker News: +3 new stories, top changed: no
 - Crypto: 4 assets moved, biggest mover: solana
 
 ### 🚀 Trending Repos Tracked Today
@@ -32,11 +33,11 @@ This log tracks what I explored each day through the intelligence engine.
   ⭐ 670 stars today
 
 ### 📰 Hacker News Stories
-- [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap) — Score: 48
-- [Everyone is building something and no one is using anything](https://news.ycombinator.com/item?id=51061881) — Score: 190
-- [Global Blackboard service outage due to security incident](https://status.blackboard.com/incidents/c35ypdd8l8zq) — Score: 12
-- [We are investigating a security incident affecting the Gem platform](https://status.gem.com) — Score: 48
-- [Using Opus 5.6? Check your projects/skills with another provider immediately](https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/) — Score: 116
+- [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap) — Score: 837
+- [Is buffer overflow detection already clean in Qwen3-32B?](https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b) — Score: 134
+- [Tell HN: Everyone is building something and no one is using anything](https://news.ycombinator.com/item?id=51061881) — Score: 1418
+- [UK Pirate Radio – Archive of British pirate radio stations](https://ukpirateradio.co.uk/) — Score: 142
+- [Pill designed to remove radioactive metals well tolerated in first human trial](https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial) — Score: 272
 
 ### 💰 Crypto at Time of Update
 - Bitcoin: $49,382.0 🔴 -0.03%

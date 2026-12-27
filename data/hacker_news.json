@@ -2,49 +2,49 @@
   "meta": {
     "schema_version": 2,
     "source_url": "https://hacker-news.firebaseio.com/v0/topstories.json",
-    "fetched_at_utc": "2026-12-26 16:44:21 UTC",
-    "fetched_at_ist": "2026-12-26 22:14:21 IST",
+    "fetched_at_utc": "2026-12-27 03:35:21 UTC",
+    "fetched_at_ist": "2026-12-27 09:05:21 IST",
     "item_count": 5,
-    "content_hash": "d510a189937d742f9a737748b69554a51b12dfeee78a31b8b8ae913fac5616c6",
-    "previous_hash": "1b40de0c9883631a3e3b34be5f6cafa362a82087fca0042bbe95e4a498b9d305",
-    "new_story_ids_vs_previous": 5,
-    "top_story_changed": true
+    "content_hash": "2755e54f87482eec0e20a119eae91cebaf03f698b10de7b6fb3bd832e85b9620",
+    "previous_hash": "d510a189937d742f9a737748b69554a51b12dfeee78a31b8b8ae913fac5616c6",
+    "new_story_ids_vs_previous": 3,
+    "top_story_changed": false
   },
   "stories": [
     {
       "id": 51062875,
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "score": 48,
-      "comments": 8
+      "score": 837,
+      "comments": 356
+    },
+    {
+      "id": 51066798,
+      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+      "score": 134,
+      "comments": 28
     },
     {
       "id": 51061881,
-      "title": "Everyone is building something and no one is using anything",
+      "title": "Tell HN: Everyone is building something and no one is using anything",
       "url": "https://news.ycombinator.com/item?id=51061881",
-      "score": 190,
-      "comments": 128
+      "score": 1418,
+      "comments": 1018
     },
     {
-      "id": 51062716,
-      "title": "Global Blackboard service outage due to security incident",
-      "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
-      "score": 12,
-      "comments": 2
+      "id": 51066416,
+      "title": "UK Pirate Radio – Archive of British pirate radio stations",
+      "url": "https://ukpirateradio.co.uk/",
+      "score": 142,
+      "comments": 41
     },
     {
-      "id": 51061402,
-      "title": "We are investigating a security incident affecting the Gem platform",
-      "url": "https://status.gem.com",
-      "score": 48,
-      "comments": 33
-    },
-    {
-      "id": 51062162,
-      "title": "Using Opus 5.6? Check your projects/skills with another provider immediately",
-      "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
-      "score": 116,
-      "comments": 30
+      "id": 51055663,
+      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+      "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+      "score": 272,
+      "comments": 65
     }
   ]
 }
