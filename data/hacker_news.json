@@ -2,49 +2,49 @@
   "meta": {
     "schema_version": 2,
     "source_url": "https://hacker-news.firebaseio.com/v0/topstories.json",
-    "fetched_at_utc": "2026-12-27 10:42:48 UTC",
-    "fetched_at_ist": "2026-12-27 16:12:48 IST",
+    "fetched_at_utc": "2026-12-28 08:31:57 UTC",
+    "fetched_at_ist": "2026-12-28 14:01:57 IST",
     "item_count": 5,
-    "content_hash": "b2fab94e9e61b79cbb02a23d5a3c98543b705e024cffd6e11fa2a352b079d993",
-    "previous_hash": "2755e54f87482eec0e20a119eae91cebaf03f698b10de7b6fb3bd832e85b9620",
-    "new_story_ids_vs_previous": 4,
+    "content_hash": "ee505a65b77ca1c34a875f69aae980a44db0cd61308f78afac48c7d653239dff",
+    "previous_hash": "b2fab94e9e61b79cbb02a23d5a3c98543b705e024cffd6e11fa2a352b079d993",
+    "new_story_ids_vs_previous": 5,
     "top_story_changed": true
   },
   "stories": [
     {
-      "id": 51071146,
-      "title": "Dav1d 1.6.0 Concorde",
-      "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
-      "score": 128,
-      "comments": 20
+      "id": 51081074,
+      "title": "Writing Leads to Thinking",
+      "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+      "score": 302,
+      "comments": 77
     },
     {
-      "id": 51062875,
-      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "score": 1048,
-      "comments": 405
+      "id": 51080048,
+      "title": "M4 Max on Linux: up to 2.8× the battery life",
+      "url": "https://axxzywastaken.github.io/aurora-feed/",
+      "score": 445,
+      "comments": 238
     },
     {
-      "id": 51065904,
-      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-      "score": 330,
-      "comments": 24
+      "id": 51074546,
+      "title": "Pulling up the ladder, locking down the future",
+      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "score": 1408,
+      "comments": 609
     },
     {
-      "id": 51072023,
-      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-      "url": "https://www.nippon.com/en/articles/-/58275",
-      "score": 69,
-      "comments": 26
+      "id": 51081476,
+      "title": "University of Arizona Systems Down After Cybersecurity Incident",
+      "url": "https://it.arizona.edu/incident",
+      "score": 85,
+      "comments": 7
     },
     {
-      "id": 51070087,
-      "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
-      "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
-      "score": 103,
-      "comments": 123
+      "id": 51080837,
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "score": 1176,
+      "comments": 327
     }
   ]
 }
