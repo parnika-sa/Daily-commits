@@ -2,49 +2,49 @@
   "meta": {
     "schema_version": 2,
     "source_url": "https://hacker-news.firebaseio.com/v0/topstories.json",
-    "fetched_at_utc": "2026-12-28 08:31:57 UTC",
-    "fetched_at_ist": "2026-12-28 14:01:57 IST",
+    "fetched_at_utc": "2026-12-29 02:32:23 UTC",
+    "fetched_at_ist": "2026-12-29 08:02:23 IST",
     "item_count": 5,
-    "content_hash": "ee505a65b77ca1c34a875f69aae980a44db0cd61308f78afac48c7d653239dff",
-    "previous_hash": "b2fab94e9e61b79cbb02a23d5a3c98543b705e024cffd6e11fa2a352b079d993",
+    "content_hash": "791430d235dd64b90576043e55dba53f5ef951bb9e83976e3d76a4920b393e4e",
+    "previous_hash": "ee505a65b77ca1c34a875f69aae980a44db0cd61308f78afac48c7d653239dff",
     "new_story_ids_vs_previous": 5,
     "top_story_changed": true
   },
   "stories": [
     {
-      "id": 51081074,
-      "title": "Writing Leads to Thinking",
-      "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
-      "score": 302,
-      "comments": 77
+      "id": 51097445,
+      "title": "Removing a fraud prevention test from Claude",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "score": 69,
+      "comments": 37
     },
     {
-      "id": 51080048,
-      "title": "M4 Max on Linux: up to 2.8× the battery life",
-      "url": "https://axxzywastaken.github.io/aurora-feed/",
-      "score": 445,
-      "comments": 238
+      "id": 51090336,
+      "title": "Claymation with Three.js",
+      "url": "https://github.com/fournarin/claymation",
+      "score": 625,
+      "comments": 103
     },
     {
-      "id": 51074546,
-      "title": "Pulling up the ladder, locking down the future",
-      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-      "score": 1408,
-      "comments": 609
+      "id": 51092981,
+      "title": "What will enter the public domain in 2027?",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "score": 309,
+      "comments": 96
     },
     {
-      "id": 51081476,
-      "title": "University of Arizona Systems Down After Cybersecurity Incident",
-      "url": "https://it.arizona.edu/incident",
-      "score": 85,
-      "comments": 7
+      "id": 51093837,
+      "title": "Time to DeClaude",
+      "url": "https://de-claude.net/",
+      "score": 1272,
+      "comments": 280
     },
     {
-      "id": 51080837,
-      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-      "score": 1176,
-      "comments": 327
+      "id": 51090466,
+      "title": "Major breach of Ansible's official registry",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise",
+      "score": 454,
+      "comments": 100
     }
   ]
 }

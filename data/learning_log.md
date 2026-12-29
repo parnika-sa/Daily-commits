@@ -4,13 +4,14 @@ This log tracks what I explored each day through the intelligence engine.
 
 ---
 
-## 📅 2026-12-29 (last updated: 00:55 IST)
+
+## 📅 2026-12-29 (last updated: 08:02 IST)
 
 ### 🧪 Source Integrity Snapshot
 | Source | Items | Last Fetch (IST) | Hash | Change Signal |
 | :--- | ---: | :--- | :--- | :--- |
 | GitHub Trending | 11 | 2026-12-18 11:32:54 IST | 2a23049e29e6 | +3 new repos, top changed: no |
-| Hacker News | 5 | 2026-12-28 14:01:57 IST | ee505a65b77c | +5 new stories, top changed: yes |
+| Hacker News | 5 | 2026-12-29 08:02:23 IST | 791430d235dd | +5 new stories, top changed: yes |
 | Crypto | 4 | 2026-12-29 00:55:49 IST | fbce45a9ead5 | 4 assets moved, biggest mover: ethereum |
 
 ### 🔎 What Changed Since Previous Snapshot
@@ -31,11 +32,11 @@ This log tracks what I explored each day through the intelligence engine.
   ⭐ 670 stars today
 
 ### 📰 Hacker News Stories
-- [Writing Leads to Thinking](https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/) — Score: 302
-- [M4 Max on Linux: up to 2.8× the battery life](https://axxzywastaken.github.io/aurora-feed/) — Score: 445
-- [Pulling up the ladder, locking down the future](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/) — Score: 1408
-- [University of Arizona Systems Down After Cybersecurity Incident](https://it.arizona.edu/incident) — Score: 85
-- [Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657) — Score: 1176
+- [Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) — Score: 69
+- [Claymation with Three.js](https://github.com/fournarin/claymation) — Score: 625
+- [What will enter the public domain in 2027?](https://publicdomainreview.org/features/entering-the-public-domain/2027/) — Score: 309
+- [Time to DeClaude](https://de-claude.net/) — Score: 1272
+- [Major breach of Ansible's official registry](https://lava.security/blog/ansible-galaxy-compromise) — Score: 454
 
 ### 💰 Crypto at Time of Update
 - Bitcoin: $48,517.0 🔴 -3.39%
@@ -44,8 +45,6 @@ This log tracks what I explored each day through the intelligence engine.
 - Bnb: $458.54 🔴 -2.79%
 
 ---
-
-
 ## 📅 2026-12-28 (last updated: 14:01 IST)
 
 ### 🧪 Source Integrity Snapshot
