@@ -2,26 +2,26 @@
 
 > Evidence-first dashboard powered by GitHub Trending, Hacker News, and CoinGecko snapshots.
 
-**Last Meaningful Data Update (UTC):** `2026-12-29 02:32:23 UTC`
+**Last Meaningful Data Update (UTC):** `2026-12-30 18:05:27 UTC`
 **Commit Policy:** `Commit only when tracked content changes`
 
 ## 📌 Today at a Glance
 
-- Top GitHub repo: **openai/plugins**
-- BTC: **$48,517.0** ↓ (-3.39%)
-- HN top story: **Removing a fraud prevention test from Claude**
+- Top GitHub repo: **cursor/plugins**
+- BTC: **$48,367.0** ↑ (+0.90%)
+- HN top story: **Ladybird is now available for Windows**
 
 ## 🔐 Data Freshness and Integrity
 
 | Source | Items | Last Fetch (UTC) | Hash | Change Summary |
 | :--- | ---: | :--- | :--- | :--- |
-| GitHub Trending | 11 | 2026-12-18 06:02:54 UTC | `2a23049e29e6` | +3 new repos, top changed: no |
-| Hacker News | 5 | 2026-12-29 02:32:23 UTC | `791430d235dd` | +5 new stories, top changed: yes |
-| Crypto | 4 | 2026-12-28 19:25:49 UTC | `fbce45a9ead5` | 4 assets moved, biggest mover: ethereum |
+| GitHub Trending | 16 | 2026-12-30 18:05:26 UTC | `b3a4899efd34` | +13 new repos, top changed: yes |
+| Hacker News | 5 | 2026-12-30 18:05:27 UTC | `2dc73087a631` | +5 new stories, top changed: yes |
+| Crypto | 4 | 2026-12-30 18:05:27 UTC | `60b16464a09a` | 4 assets moved, biggest mover: ethereum |
 
 ## 🧭 Change Summary
 
-- GitHub: +3 new repos, top changed: no
+- GitHub: +13 new repos, top changed: yes
 - Hacker News: +5 new stories, top changed: yes
 - Crypto: 4 assets moved, biggest mover: ethereum
 
@@ -30,11 +30,11 @@
 | Metric | Value |
 | :--- | :--- |
 | Date (IST) | `2026-12-30` |
-| Commits Today | `3` / `100` |
-| Remaining Today | `97` |
-| Progress | `░░░░░░░░░░░░░░░░░░░░` 3% |
+| Commits Today | `4` / `100` |
+| Remaining Today | `96` |
+| Progress | `░░░░░░░░░░░░░░░░░░░░` 4% |
 | Streak | `137` day(s) |
-| Last Commit (IST) | `2026-12-30 08:43:38 IST` |
+| Last Commit (IST) | `2026-12-30 16:15:06 IST` |
 | Count Source | `git-history` |
 | Status | 🔄 `on-track` |
 
@@ -48,39 +48,39 @@
 | 2026-12-27 | 5 | `█░░░░░░░░░░░░░░░░░░░` 5% |
 | 2026-12-28 | 3 | `░░░░░░░░░░░░░░░░░░░░` 3% |
 | 2026-12-29 | 4 | `░░░░░░░░░░░░░░░░░░░░` 4% |
-| 2026-12-30 | 3 | `░░░░░░░░░░░░░░░░░░░░` 3% |
+| 2026-12-30 | 4 | `░░░░░░░░░░░░░░░░░░░░` 4% |
 
 ## 💰 Crypto Snapshot
 
 | Asset | Price (USD) | 24h Change | Trend |
 | :--- | ---: | ---: | :---: |
-| Bitcoin | $48,517.0 | -3.39% | 🔴 |
-| Ethereum | $1,545.75 | -3.92% | 🔴 |
-| Solana | $59.16 | -3.26% | 🔴 |
-| Bnb | $458.54 | -2.79% | 🔴 |
+| Bitcoin | $48,367.0 | +0.90% | 🟢 |
+| Ethereum | $1,555.06 | +1.68% | 🟢 |
+| Solana | $58.78 | -0.12% | 🔴 |
+| Bnb | $454.95 | -0.28% | 🔴 |
 
 ## 🚀 Top Trending Repositories
 
 | Repository | Language | ⭐ Today | About |
 | :--- | :--- | ---: | :--- |
-| [openai/plugins](https://github.com/openai/plugins) | JavaScript | 1,248 stars today | OpenAI Plugins |
-| [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | 1,347 stars today | Skills for Real Engineers. Straight from my .agents directory. |
-| [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | HTML | 1,265 stars today | from vibe coding to agentic engineering - practice makes claude perfect |
-| [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | Python | 265 stars today | Skills for the Gemini API, SDK and model/agent interactions |
-| [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | Rust | 670 stars today | A fast, native Microsoft Teams chat client. |
-| [gofiber/fiber](https://github.com/gofiber/fiber) | Go | 385 stars today | ⚡️ Express inspired web framework written in Go |
-| [commaai/openpilot](https://github.com/commaai/openpilot) | Python | 218 stars today | openpilot is an operating system for robotics. Currently, it upgrades the driver… |
-| [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | Go | 369 stars today | Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes… |
+| [cursor/plugins](https://github.com/cursor/plugins) | TypeScript | 2,631 stars today | Cursor plugin specification and official plugins |
+| [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Python | 2,252 stars today | Agent skills that turn a request into 2D game art: characters, moves, maps, and … |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | 1,703 stars today | Skills for Real Engineers. Straight from my .agents directory. |
+| [OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM) | Python | 487 stars today | VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice D… |
+| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Rust | 1,077 stars today | The design vocabulary for your coding agent. Steer with polish and bolder, revie… |
+| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Python | 2,028 stars today | Autonomous Hacking Agent for Red Team |
+| [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | Go | 626 stars today | RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engi… |
+| [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) | HTML | 978 stars today | Paused. Updates: thisnick.me/updates |
 
 ## 📰 Top Hacker News Stories
 
 | Story | Score | 💬 |
 | :--- | ---: | ---: |
-| [Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) | 69 | 37 |
-| [Claymation with Three.js](https://github.com/fournarin/claymation) | 625 | 103 |
-| [What will enter the public domain in 2027?](https://publicdomainreview.org/features/entering-the-public-domain/2027/) | 309 | 96 |
-| [Time to DeClaude](https://de-claude.net/) | 1272 | 280 |
-| [Major breach of Ansible's official registry](https://lava.security/blog/ansible-galaxy-compromise) | 454 | 100 |
+| [Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/) | 303 | 118 |
+| [How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms/) | 155 | 17 |
+| [Embracing USB-C](https://chuck.is/usb-c/) | 48 | 6 |
+| [Ask HN: Is requiring Full Disk Access for a coding test normal now?](https://news.ycombinator.com/item?id=51090202) | 907 | 621 |
+| [Show HN: Websites that closed for the holidays for security reasons](https://www.adriankrebs.ch/blog/holiday-shutdowns/) | 292 | 176 |
 
 ---
 > This README is generated by automation scripts in `scripts/`.

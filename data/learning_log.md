@@ -6,44 +6,45 @@ This log tracks what I explored each day through the intelligence engine.
 
 
 
-## 📅 2026-12-30 (last updated: 08:02 IST)
+
+## 📅 2026-12-30 (last updated: 23:35 IST)
 
 ### 🧪 Source Integrity Snapshot
 | Source | Items | Last Fetch (IST) | Hash | Change Signal |
 | :--- | ---: | :--- | :--- | :--- |
-| GitHub Trending | 11 | 2026-12-18 11:32:54 IST | 2a23049e29e6 | +3 new repos, top changed: no |
-| Hacker News | 5 | 2026-12-29 08:02:23 IST | 791430d235dd | +5 new stories, top changed: yes |
-| Crypto | 4 | 2026-12-29 00:55:49 IST | fbce45a9ead5 | 4 assets moved, biggest mover: ethereum |
+| GitHub Trending | 16 | 2026-12-30 23:35:26 IST | b3a4899efd34 | +13 new repos, top changed: yes |
+| Hacker News | 5 | 2026-12-30 23:35:27 IST | 2dc73087a631 | +5 new stories, top changed: yes |
+| Crypto | 4 | 2026-12-30 23:35:27 IST | 60b16464a09a | 4 assets moved, biggest mover: ethereum |
 
 ### 🔎 What Changed Since Previous Snapshot
-- GitHub: +3 new repos, top changed: no
+- GitHub: +13 new repos, top changed: yes
 - Hacker News: +5 new stories, top changed: yes
 - Crypto: 4 assets moved, biggest mover: ethereum
 
 ### 🚀 Trending Repos Tracked Today
-- **[openai/plugins](https://github.com/openai/plugins)** (JavaScript) — OpenAI Plugins  
-  ⭐ 1,248 stars today
+- **[cursor/plugins](https://github.com/cursor/plugins)** (TypeScript) — Cursor plugin specification and official plugins  
+  ⭐ 2,631 stars today
+- **[0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)** (Python) — Agent skills that turn a request into 2D game art: characters, moves, maps, and   
+  ⭐ 2,252 stars today
 - **[mattpocock/skills](https://github.com/mattpocock/skills)** (Shell) — Skills for Real Engineers. Straight from my .agents directory.  
-  ⭐ 1,347 stars today
-- **[shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)** (HTML) — from vibe coding to agentic engineering - practice makes claude perfect  
-  ⭐ 1,265 stars today
-- **[google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)** (Python) — Skills for the Gemini API, SDK and model/agent interactions  
-  ⭐ 265 stars today
-- **[danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams)** (Rust) — A fast, native Microsoft Teams chat client.  
-  ⭐ 670 stars today
+  ⭐ 1,703 stars today
+- **[OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM)** (Python) — VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice D  
+  ⭐ 487 stars today
+- **[pbakaus/impeccable](https://github.com/pbakaus/impeccable)** (Rust) — The design vocabulary for your coding agent. Steer with polish and bolder, revie  
+  ⭐ 1,077 stars today
 
 ### 📰 Hacker News Stories
-- [Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) — Score: 69
-- [Claymation with Three.js](https://github.com/fournarin/claymation) — Score: 625
-- [What will enter the public domain in 2027?](https://publicdomainreview.org/features/entering-the-public-domain/2027/) — Score: 309
-- [Time to DeClaude](https://de-claude.net/) — Score: 1272
-- [Major breach of Ansible's official registry](https://lava.security/blog/ansible-galaxy-compromise) — Score: 454
+- [Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/) — Score: 303
+- [How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms/) — Score: 155
+- [Embracing USB-C](https://chuck.is/usb-c/) — Score: 48
+- [Ask HN: Is requiring Full Disk Access for a coding test normal now?](https://news.ycombinator.com/item?id=51090202) — Score: 907
+- [Show HN: Websites that closed for the holidays for security reasons](https://www.adriankrebs.ch/blog/holiday-shutdowns/) — Score: 292
 
 ### 💰 Crypto at Time of Update
-- Bitcoin: $48,517.0 🔴 -3.39%
-- Ethereum: $1,545.75 🔴 -3.92%
-- Solana: $59.16 🔴 -3.26%
-- Bnb: $458.54 🔴 -2.79%
+- Bitcoin: $48,367.0 🟢 +0.90%
+- Ethereum: $1,555.06 🟢 +1.68%
+- Solana: $58.78 🔴 -0.12%
+- Bnb: $454.95 🔴 -0.28%
 
 ---
 ## 📅 2026-12-29 (last updated: 08:02 IST)

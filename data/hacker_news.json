@@ -2,49 +2,49 @@
   "meta": {
     "schema_version": 2,
     "source_url": "https://hacker-news.firebaseio.com/v0/topstories.json",
-    "fetched_at_utc": "2026-12-29 02:32:23 UTC",
-    "fetched_at_ist": "2026-12-29 08:02:23 IST",
+    "fetched_at_utc": "2026-12-30 18:05:27 UTC",
+    "fetched_at_ist": "2026-12-30 23:35:27 IST",
     "item_count": 5,
-    "content_hash": "791430d235dd64b90576043e55dba53f5ef951bb9e83976e3d76a4920b393e4e",
-    "previous_hash": "ee505a65b77ca1c34a875f69aae980a44db0cd61308f78afac48c7d653239dff",
+    "content_hash": "2dc73087a631b87e653ed655398f045fe3bd4c72f348f4d6a770b43c574ece04",
+    "previous_hash": "791430d235dd64b90576043e55dba53f5ef951bb9e83976e3d76a4920b393e4e",
     "new_story_ids_vs_previous": 5,
     "top_story_changed": true
   },
   "stories": [
     {
-      "id": 51097445,
-      "title": "Removing a fraud prevention test from Claude",
-      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-      "score": 69,
-      "comments": 37
+      "id": 51120999,
+      "title": "Ladybird is now available for Windows",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "score": 303,
+      "comments": 118
     },
     {
-      "id": 51090336,
-      "title": "Claymation with Three.js",
-      "url": "https://github.com/fournarin/claymation",
-      "score": 625,
-      "comments": 103
+      "id": 51120884,
+      "title": "How LLMs work, an intuitive and visual guide",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "score": 155,
+      "comments": 17
     },
     {
-      "id": 51092981,
-      "title": "What will enter the public domain in 2027?",
-      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
-      "score": 309,
-      "comments": 96
+      "id": 51121362,
+      "title": "Embracing USB-C",
+      "url": "https://chuck.is/usb-c/",
+      "score": 48,
+      "comments": 6
     },
     {
-      "id": 51093837,
-      "title": "Time to DeClaude",
-      "url": "https://de-claude.net/",
-      "score": 1272,
-      "comments": 280
+      "id": 51090202,
+      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+      "url": "https://news.ycombinator.com/item?id=51090202",
+      "score": 907,
+      "comments": 621
     },
     {
-      "id": 51090466,
-      "title": "Major breach of Ansible's official registry",
-      "url": "https://lava.security/blog/ansible-galaxy-compromise",
-      "score": 454,
-      "comments": 100
+      "id": 51117176,
+      "title": "Show HN: Websites that closed for the holidays for security reasons",
+      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+      "score": 292,
+      "comments": 176
     }
   ]
 }
