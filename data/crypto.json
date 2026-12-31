@@ -2,31 +2,31 @@
   "meta": {
     "schema_version": 2,
     "source_url": "https://api.coingecko.com/api/v3/simple/price",
-    "fetched_at_utc": "2026-12-30 18:05:27 UTC",
-    "fetched_at_ist": "2026-12-30 23:35:27 IST",
+    "fetched_at_utc": "2026-12-31 19:15:59 UTC",
+    "fetched_at_ist": "2027-01-01 00:45:59 IST",
     "asset_count": 4,
-    "content_hash": "60b16464a09a6b7090308453fd7371b5123820e48a1ef69097d06f0037cd6ad0",
-    "previous_hash": "fbce45a9ead55e74b0a8e0a58e4083c305f243a9950faaea79b28423fbf397a6",
+    "content_hash": "812c37ce848a2d69b1b6cdce8bf23c710c47f5ae517f51597a8dad11f8217e95",
+    "previous_hash": "60b16464a09a6b7090308453fd7371b5123820e48a1ef69097d06f0037cd6ad0",
     "assets_changed_vs_previous": 4,
-    "largest_move_asset": "ethereum",
-    "largest_move_24h": 1.6848
+    "largest_move_asset": "bitcoin",
+    "largest_move_24h": 1.7439
   },
   "assets": {
     "bitcoin": {
-      "price_usd": 48367.0,
-      "change_24h": 0.9048548236069758
+      "price_usd": 49120.0,
+      "change_24h": 1.7439072541277352
     },
     "ethereum": {
-      "price_usd": 1555.06,
-      "change_24h": 1.684817953107889
+      "price_usd": 1579.85,
+      "change_24h": 1.4431575315149867
     },
     "solana": {
-      "price_usd": 58.78,
-      "change_24h": -0.12098109998616344
+      "price_usd": 59.14,
+      "change_24h": 0.764861515063451
     },
     "bnb": {
-      "price_usd": 454.95,
-      "change_24h": -0.2838814222318614
+      "price_usd": 460.14,
+      "change_24h": 1.1183932477440335
     }
   }
 }
